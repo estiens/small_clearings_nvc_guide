@@ -39,7 +39,7 @@
 
   #v(0.6em)
 
-  This work is licensed under a *Creative Commons Attribution 4.0 International* license (CC BY 4.0). You are free to share, copy, redistribute, adapt, remix, transform, and build upon this material — for any purpose, including commercially — as long as you give appropriate credit to the original author and indicate if changes were made.
+  This work is licensed under a *Creative Commons Attribution 4.0 International* license (CC BY 4.0). You are free to share, copy, redistribute, adapt, remix, transform, and build upon this material — for any purpose, including commercially — as long as you give appropriate credit to the author, Eric Stiens, and indicate if changes were made.
 
   #v(0.4em)
 

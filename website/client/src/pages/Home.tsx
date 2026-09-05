@@ -372,8 +372,7 @@ export default function Home() {
               <p style={{ fontSize: "0.75rem", color: "var(--faded)", fontFamily: "IBM Plex Mono, monospace", lineHeight: 1.7 }}>
                 This work is licensed under a Creative Commons Attribution 4.0 International license (CC BY 4.0).
                 You are free to share, copy, redistribute, adapt, remix, transform, and build upon this material
-                — for any purpose, including commercially — as long as you give appropriate credit to the original
-                author and indicate if changes were made.
+                — for any purpose, including commercially — as long as you give appropriate credit to the author, Eric Stiens, and indicate if changes were made.
               </p>
               <p style={{ fontSize: "0.7rem", color: "var(--turmeric)", marginTop: "0.5rem", fontFamily: "IBM Plex Mono, monospace" }}>
                 creativecommons.org/licenses/by/4.0
