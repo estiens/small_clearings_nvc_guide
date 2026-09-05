@@ -73,7 +73,7 @@ The person being chased stops. And, because they have actually read the booklet,
 
 It didn't land. But they laughed inwardly. That felt sane.
 
-_Nothing true is ever said in anger_ — a paraphrase of a common workshop trope, not a sentence Rosenberg wrote — is the old dominator move with new vocabulary. It performs the same structural sleight-of-hand as the is-of-identity: _I am calm, therefore I am right; you are angry, therefore you are wrong_ — but now with the moral authority of a nonviolent communication practice behind it.
+_Nothing true is ever said in anger_ — a paraphrase of a common workshop trope, not a sentence Rosenberg wrote — is the old dominator move with new vocabulary. It performs the same structural sleight-of-hand as the is-of-identity: _I am calm, therefore I am right; you are angry, therefore you are wrong_ — but now with a nonviolent communication practice behind it.
 
 Notice what has not actually been established: that the person doing the chasing is calm. They're not calm. They're screaming. They're in pursuit. _Calm_ in this formula is not a description of an emotional state; it's a badge handed to whoever invokes NVC grammar, regardless of what their nervous system is actually doing. You don't have to be regulated to claim the calm position. You only have to be using the right vocabulary while the other person is using the wrong one.
 
@@ -81,7 +81,7 @@ The person demanding NVC compliance while pursuing you is doing something more v
 
 Both traps end the same place: your interior was the problem, and here is the practice to make you quiet.
 
-What the form does well, when it's used honestly rather than weaponized, is this: when the codependent person tries to assemble the sentence, the structure asks _hang on — do you actually have a request, or are you hoping they'll guess?_ When the controlling person tries to assemble the sentence, it asks _is this a request, or will you punish them when they say no?_ Either question interrupts a particular kind of disappearing — the self-disappearing of the codependent, the consent-disappearing of the controller. Neither is fully escapable from inside the form, not without abandoning the form altogether, which a lot of people do, and which is its own kind of tell.
+What the form does well, when it's used honestly rather than weaponized, is this: when the codependent person tries to assemble the sentence, the structure asks _hang on — do you actually have a request, or are you hoping they'll guess?_ When the controlling person tries to assemble the sentence, it asks _is this a request, or will you punish them when they say no?_ Neither trap is fully escapable from inside the form, not without abandoning the form altogether, which a lot of people do, and which is its own kind of tell.
 
 The form doesn't fix the patterning. The patterning gets fixed by slow uneven work over years, if it gets fixed at all. What the form does is hold up a mirror — your particular survival strategy made visible, sentence by sentence, in the exact way it has been hiding itself inside your particular kind of articulate.
 
@@ -97,7 +97,7 @@ NVC isn't asking you to stay. _I need to leave this conversation_ is a fully val
 
 There's a difference between _NVC doesn't apply here because you're being harmed_ and _NVC applies here, and what it is telling you is to leave._ The second sentence is sometimes the answer. You used the practice, and the practice told you to go.
 
-Once sovereignty is internalized — both kinds, the one that lets you ask cleanly and the one that lets you walk — a quieter grief arrives. You can't guarantee connection. Your stuff sits on your side, theirs sits on theirs. Soft-pedaling needs or swallowing them only increases the distance. Speaking them cleanly sometimes reveals the relationship was never what you imagined. Other people become less threatening; some of them also become sadder, viewed accurately.
+Once you can ask cleanly and walk when you need to, a quieter grief arrives. You can't guarantee connection. Your stuff sits on your side, theirs sits on theirs. Soft-pedaling needs or swallowing them only increases the distance. Speaking them cleanly sometimes reveals the relationship was never what you imagined. Other people become less threatening. Some of them, seen straight, become sadder.
 
 #chevron-break
 
@@ -105,7 +105,7 @@ Once sovereignty is internalized — both kinds, the one that lets you ask clean
 
 Most of us, when we finally get the feeling and need out, lead with the gap. _I am hurt and I am needing partnership._ True. Useful. There is a related sentence that does different work: _I am hurt — and what I am longing for is more of our days having a sense of partnership in them._
 
-The longing form points at what you'd be moving toward if there were more of it — the direction of the wanting, not just the weight of the lack. The other person gets to feel the shape of what you're actually after, instead of only the absence. Harder to defend against, harder to weaponize, and usually more honest, since most of the time the thing you want isn't the disappearance of the bad version; it's the presence of a better one.
+The longing form points at what you'd be moving toward if there were more of it. Most of the time the thing you want isn't the disappearance of the bad version; it's the presence of a better one.
 
 And sometimes, even with the form held lightly and the traps avoided and the language as clean as you can make it, the true thing still doesn't land.
 
@@ -117,4 +117,4 @@ Most introductory material skips the part that comes next: there's grief built i
 
 #pullquote[The grief that comes with naming an unmet need is part of what the form is doing.]
 
-The willingness to feel what you actually need — even when the need isn't going to be met, especially then — is most of what the practice is training. The feeling runs its course. The need names itself again later, in a different conversation, with someone who has more capacity.
+The willingness to feel what you actually need — even when the need isn't going to be met, especially then — is most of what the form is for. The need shows up again later, in a different conversation, with someone who has more capacity.

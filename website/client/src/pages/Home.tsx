@@ -421,7 +421,7 @@ export default function Home() {
                 performance most of us run right before we lose it; the practice has nothing to say about your
                 manners. Therapy has its couch and its fifty minutes; this lives in the dishes, the boss email,
                 the text from your sister at 9:47 on a Tuesday that made your chest tighten before you'd read it.
-                The articulate-fight version is the loudest of the three. Anyone who's been on the receiving end
+                The articulate-fight version is the loudest. Anyone who's been on the receiving end
                 of someone using the form to score points knows what that sounds like.
               </p>
             </div>
@@ -439,7 +439,6 @@ export default function Home() {
               At first, yes, it sounds stilted. <em>I'm feeling X and I'm needing Y and would you be willing to Z.</em>{" "}
               Awkward, the way anything new is awkward when it pokes at parts of you that haven't been poked.
               It looks like cosplay until one day it doesn't, and you can't quite say when it changed.
-              People who've been at it for years don't, in conversation, sound like they're using it.
             </p>
           </FadeIn>
         </div>
@@ -488,8 +487,7 @@ export default function Home() {
                 tend to catch it faster, sometimes before the words are out.
               </p>
               <p style={{ marginTop: "1.2rem" }}>
-                They keep coming anyway, delivering a finding about someone else when what the body actually
-                needed was a report from itself. Run the translation before you open your mouth.
+                The charges keep coming anyway, delivering a finding about someone else when what the body actually needed was a report from itself. Run the translation before you open your mouth.
               </p>
             </div>
           </FadeIn>
@@ -539,7 +537,7 @@ export default function Home() {
               </table>
               <p style={{ fontSize: "0.78rem", color: "var(--faded)", marginTop: "0.75rem", fontStyle: "italic" }}>
                 If the verdict is also a structural fact — the institution really did dismiss you, the boss really is
-                doing what you said — the table is not asking you to translate that away. The personal grammar and the
+                doing what you said — the practice isn't asking you to translate that away. The personal grammar and the
                 political work run on different tracks, and the political one is sometimes the one that has to happen first.
               </p>
             </div>
@@ -548,7 +546,7 @@ export default function Home() {
           <FadeIn delay={150}>
             <div style={{ marginTop: "2rem" }}>
               <p>
-                The reason it matters that <em>attacked</em> is not a feeling has nothing to do with grammar.
+                The reason it matters that <em>attacked</em> is not a feeling isn't grammar pedantry.
                 Saying <em>you attacked me</em> puts the entire drama inside the other person's character.
                 They will defend. You will press. The conversation becomes about whether they are an attacker
                 and whether you are a person who exaggerates. What was actually going on — that you are hurt,
@@ -654,7 +652,7 @@ export default function Home() {
               allowed to cry. You've called <em>fine</em> a state you decided to stop looking into.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              First: anger is a signal. Sometimes the most trustworthy signal you have. The consuming kind —
+              Anger is a signal. Sometimes the most trustworthy signal you have. The consuming kind —
               the kind that leaves you in the bathtub unknotting your own muscles, the kind that has you screaming
               until there is nothing left — is reporting one thing: <em>harm is being done here, and it must be
               acknowledged.</em>
@@ -675,8 +673,7 @@ export default function Home() {
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               Sometimes the anger underneath is fear — of losing the connection, or that turning soft will get
-              you killed in the household you grew up in. Sometimes it's grief that hasn't been allowed to weep
-              yet. Or humiliation, the body's response to being made small in public. Or a much older anger on
+              you killed in the household you grew up in. Sometimes it's humiliation, the body's response to being made small in public. Or a much older anger on
               loan from someone in your family who never got to feel theirs — running its old program through you,
               decades later.
             </p>
@@ -716,7 +713,7 @@ export default function Home() {
             </p>
             <div className="dingmark">❦</div>
             <p>
-              The specific shapes vary: fear of losing the connection, fear of being seen and rejected, fear of
+              The shapes vary: fear of being seen and rejected, fear of
               one's own anger in households where anger had a body count, fear of becoming the parent, fear that
               is the body remembering something the mind has agreed to forget. They feel different from the
               inside because they are different. A lot of the work, quietly, is just slowing down enough to
@@ -914,7 +911,7 @@ export default function Home() {
               <em>Nothing true is ever said in anger</em> — a paraphrase of a common workshop trope, not a sentence
               Rosenberg wrote — is the old dominator move with new vocabulary. It performs the same structural
               sleight-of-hand as the is-of-identity: <em>I am calm, therefore I am right; you are angry, therefore
-              you are wrong</em> — but now with the moral authority of a nonviolent communication practice behind it.
+              you are wrong</em> — but now with a nonviolent communication practice behind it.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               Notice what has not actually been established: that the person doing the chasing is calm. They're
@@ -943,9 +940,7 @@ export default function Home() {
               What the form does well, when it's used honestly rather than weaponized, is this: when the
               codependent person tries to assemble the sentence, the structure asks <em>hang on — do you actually
               have a request, or are you hoping they'll guess?</em> When the controlling person tries to assemble
-              the sentence, it asks <em>is this a request, or will you punish them when they say no?</em> Either
-              question interrupts a particular kind of disappearing — the self-disappearing of the codependent,
-              the consent-disappearing of the controller. Neither is fully escapable from inside the form, not
+              the sentence, it asks <em>is this a request, or will you punish them when they say no?</em> Neither trap is fully escapable from inside the form, not
               without abandoning the form altogether, which a lot of people do, and which is its own kind of tell.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
@@ -992,11 +987,9 @@ export default function Home() {
               the answer. You used the practice, and the practice told you to go.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              Once sovereignty is internalized — both kinds, the one that lets you ask cleanly and the one that
-              lets you walk — a quieter grief arrives. You can't guarantee connection. Your stuff sits on your
+              Once you can ask cleanly and walk when you need to, a quieter grief arrives. You can't guarantee connection. Your stuff sits on your
               side, theirs sits on theirs. Soft-pedaling needs or swallowing them only increases the distance.
-              Speaking them cleanly sometimes reveals the relationship was never what you imagined. Other people
-              become less threatening; some of them also become sadder, viewed accurately.
+              Speaking them cleanly sometimes reveals the relationship was never what you imagined. Other people become less threatening. Some of them, seen straight, become sadder.
             </p>
             <div className="dingmark">❯ ❯ ❯</div>
             <p>
@@ -1008,11 +1001,7 @@ export default function Home() {
               <em>I am hurt — and what I am longing for is more of our days having a sense of partnership in them.</em>
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              The longing form points at what you'd be moving toward if there were more of it — the direction of
-              the wanting, not just the weight of the lack. The other person gets to feel the shape of what you're
-              actually after, instead of only the absence. Harder to defend against, harder to weaponize, and
-              usually more honest, since most of the time the thing you want isn't the disappearance of the bad
-              version; it's the presence of a better one.
+              The longing form points at what you'd be moving toward if there were more of it. Most of the time the thing you want isn't the disappearance of the bad version; it's the presence of a better one.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               And sometimes, even with the form held lightly and the traps avoided and the language as clean as
@@ -1036,10 +1025,7 @@ export default function Home() {
               one opens. Sometimes it doesn't.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              The grief that comes with naming an unmet need is part of what the form is doing. The willingness
-              to feel what you actually need — even when the need isn't going to be met, especially then — is
-              most of what the practice is training. The feeling runs its course. The need names itself again
-              later, in a different conversation, with someone who has more capacity.
+              The grief that comes with naming an unmet need is part of what the form is doing. The willingness to feel what you actually need — even when the need isn't going to be met, especially then — is most of what the form is for. The need shows up again later, in a different conversation, with someone who has more capacity.
             </p>
           </FadeIn>
         </div>
@@ -1060,8 +1046,7 @@ export default function Home() {
                 answer that finally leaves your face. Three seconds, usually. Sometimes the rest of the conversation.
                 Sometimes the text sits on your phone for half an hour while your thumb hovers and you cycle through
                 six versions of an answer. Sometimes the thing your boss said in the meeting becomes an email you
-                write that night, after rewriting the second sentence four times. Most of the practice happens in
-                those gaps — alone, with the version of you that gets loud when there is no one watching.
+                write that night, after rewriting the second sentence four times. It happens in those gaps — alone, with the version of you that gets loud when there is no one watching.
               </p>
               <p style={{ marginTop: "1.2rem" }}>
                 The first move is a pause. Not a long one. Long enough to ask: <em>This is a feeling. What story
@@ -1094,9 +1079,7 @@ export default function Home() {
               all. Right now, in your kitchen, what you have is enough.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              This is, counter-intuitively, one of the harder moves to learn. Because the real trap, for many of
-              us, isn't failing to find the story. The real trap is digging into the story when there was nothing
-              in it that actually needed digging up.
+              This is one of the harder moves to learn. The trap isn't failing to find the story. It's excavating a story that had nothing in it.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               <strong>When the thinking is the avoidance.</strong>
@@ -1108,8 +1091,7 @@ export default function Home() {
                 <em> let me not say what I am feeling.</em> The analysis works as a way to stay in the head and out
                 of the body, out of the room, out of the request. Therapy and NVC and{" "}
                 <Annotation links={A.ifs}>IFS</Annotation> and somatics and astrology and your friend's podcast
-                all come pre-installed with permission to keep digging instead of speaking. The dig turns into the
-                new performance.
+                all come pre-installed with permission to keep excavating instead of speaking. The excavation turns into the new performance.
               </p>
               <p style={{ marginTop: "1.2rem" }}>
                 The check is small. <em>Could I just say the feeling and the need now, here, to this person, and
@@ -1158,13 +1140,11 @@ export default function Home() {
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               <Annotation links={A.sarahPeyton}>Sarah Peyton</Annotation> calls the part of you that learns to do
-              this the <em>Resonating Self-Witness</em>. It is a part you are deliberately cultivating, in the same
-              way one might cultivate a meditation practice or a dance form — slowly, by repetition, with no
+              this the <em>Resonating Self-Witness</em>. It is a part you are deliberately cultivating, the way you'd cultivate a meditation practice or a dance form — slowly, by repetition, with no
               measurable progress on most days and a different person at the end of a year.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              What it sounds like, lived from the inside, is not the absence of harshness. The harshness still
-              shows up. Another voice is in the room when it does, already listening for it. After enough
+              Lived from the inside, it doesn't sound like the harshness is gone. The harshness still shows up. Another voice is in the room when it does, already listening for it. After enough
               practice, the witness picks up the shift in the body before the inner critic finishes its
               sentence — sometimes before the critic has gotten its first word out. The chest tightens.
               Something starts to move toward <em>you idiot.</em> The witness gets there first:{" "}
@@ -1234,16 +1214,14 @@ export default function Home() {
               Whoever writes back tomorrow is quieter than either of them.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              You don't have to commit to either lineage to use the move. The small portable grammar of feelings
-              and needs is most useful as a hinge between bigger traditions, not as a religion in its own right.
+              You don't have to commit to either lineage to use the move.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              Feelings run their course; the interpretation shifts after. Often you don't need to know why. The
-              feeling passes. The need, named, gets met or it doesn't. You move on.
+              Feelings run their course; the interpretation shifts after. Often you don't need to know why.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               Most often, when the pause has done its work and the feeling has been found, what's left is the
-              need. <em>Connection. Rest. A say in your own life. Mattering. To be seen. Solitude. Care.</em>
+              need. It's the same short list every time.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               Speak from there. Or don't speak yet, because the speaking can come later, and right now what's
@@ -1305,8 +1283,7 @@ export default function Home() {
               <em>Are you hurt? Are you scared? Are you exhausted? Do you need to feel like this matters to
               someone right now?</em> You are asking precisely because you cannot know — they may not even
               know themselves yet — and the question is the room being made for the feeling to arrive. Even
-              when you think you know, even when you absolutely do, the asking is how you tell them you want
-              them to feel what they are feeling, and want them to know you are there for it.
+              when you think you know, even when you absolutely do, the asking is how you tell them the feeling is welcome, and that you're staying for it.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               <Annotation links={A.sarahPeyton}>Sarah Peyton</Annotation> has been making this point for years
@@ -1354,14 +1331,12 @@ export default function Home() {
               the things he believed in still exist somewhere. You don't have to agree with any of it. You
               don't have to say any of it out loud. You can. You can also just be present and not bait the
               trap. The asymmetric move is internal — what you're doing inside yourself while he is talking.
-              Refusing to get recruited. Keeping your own interior alive while his runs hot. Not escalating,
-              not baiting, not collapsing into the performance of agreement. That's not passivity — that's a
+              Refusing to get recruited. Keeping your own interior alive while his runs hot. Not escalating, not collapsing into the performance of agreement. That's not passivity — that's a
               specific choice about what to do with your nervous system in a room where nobody asked for your
               cooperation. And it does, weirdly, change the room. Sometimes.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              You can do this with people who don't deserve it by their behavior, or whose worldview you find
-              repugnant — the practice doesn't require their cooperation. Whether to spend yourself this way
+              You can do this with people who don't deserve it by their behavior, or whose worldview you find repugnant. Whether to spend yourself this way
               on a particular night is your call. Protecting your own nervous system is a real concern,
               especially across asymmetric power dynamics, and the answer is sometimes <em>no, not tonight,
               not this person, not in this body.</em>
@@ -1414,7 +1389,7 @@ export default function Home() {
               in them.{" "}
               <Annotation links={A.roxy}>Roxy Manning</Annotation>,{" "}
               <Annotation links={A.edmundoNorte}>Edmundo Norte</Annotation>, and <Annotation links={A.meenadchi}>Meenadchi</Annotation> on the practice's blind
-              spots about race, power, and which bodies the standard packaging assumes.
+              spots about race, power, and which bodies it assumes.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               NVC as packaged often assumes a body that hasn't been racialized into chronic survival mode. A
@@ -1426,11 +1401,11 @@ export default function Home() {
               The four-step assumes a body that can find a feeling and ask for a need. When the body is frozen,
               exhausted, in sympathetic survival, or being asked to translate itself into a vocabulary not its
               own, the work is upstream of language. The trauma-informed lineage is the part of the field that
-              has been pointing this out, refining the practice for it, and refusing to let <em>technique</em>{" "}
-              stand in for <em>enough safety to use the technique.</em> That's where to go next.
+              has been pointing this out, refining the practice for it, and refusing to let the <em>technique</em>{" "}
+              substitute for <em>the safety it needs to work.</em> That's where to go next.
             </p>
             <div className="pull-quote" style={{ marginTop: "2rem" }}>
-              Most of what you have to do is not leave.
+              Most of what you have to do is stay.
             </div>
           </FadeIn>
         </div>
@@ -1482,12 +1457,7 @@ export default function Home() {
                 The same grammar holds when you're the one who's been harmed. <em>She is an abuser</em> is the
                 is-of-identity aimed in a direction that feels righteous — it might even feel accurate — but it
                 works by the same mechanism. It renders a person permanent by their worst behavior. Harm describes
-                behavior. Behavior can be named, accounted for, sometimes changed. The person isn't the act, even
-                when the act has been serious and the pattern long. Knowing that harm describes behavior rather
-                than freezing a person into a permanent role is precision, not minimization. One person's
-                behavior can be far more harmful. One person can go far deeper into denial, reversal, and
-                coercion. The grammar still matters: we name the pattern without rendering anyone ontologically
-                evil. This leaves room for real accountability instead of permanent verdicts.
+                behavior. Behavior can be named, accounted for, sometimes changed. The person isn't the act, even when the act has been serious and the pattern long.
               </p>
               <p style={{ marginTop: "1.2rem" }}>
                 This is a discipline of interior clarity — not a rule for how survivors must speak. <em>She is an
@@ -1524,7 +1494,7 @@ export default function Home() {
               changing it. Saying <em>you are selfish</em> installs a particular state in your nervous system:
               prosecutorial, certain, slightly armored, ready to fight. Saying <em>I am hurt and I am longing
               for partnership</em> installs a different state: vulnerable, located in the body, no longer at war.
-              Even the sentence you don't say does construction work — same body, quieter materials.
+              Even the sentence you don't say does construction work.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               If that sounds like a strong claim, it is. It's also the claim Marshall Rosenberg himself was
@@ -1572,33 +1542,28 @@ export default function Home() {
               soften.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              All of these approaches share the same refusal of a single, fixed, judging self.
-            </p>
-            <p style={{ marginTop: "1.2rem" }}>
               It's also why the{" "}
               <Annotation links={A.ifs}>IFS people</Annotation> and the{" "}
               <Annotation links={A.resmaa}>somatic trauma people</Annotation> have all, independently, found
               their way into NVC's adjacent territory. Because the underlying claim of the practice — that the
               self isn't a unitary thing pronouncing on the world from a fixed throne, but a moving collection
               of feelings, needs, parts, and bodies, all of which deserve precise language — is a claim{" "}
-              <Annotation links={A.ifs}>Internal Family Systems</Annotation> makes from one direction, that{" "}
-              <Annotation links={A.polyvagal}>polyvagal-informed somatic work</Annotation> makes from another,
-              that{" "}
-              <Annotation links={A.buddhismIFS}>Buddhist parts-work</Annotation> — what the tradition calls{" "}
-              <em>anatta</em>, no-self — makes from a third. NVC translates between them with a small, portable
-              grammar.
+              <Annotation links={A.ifs}>Internal Family Systems</Annotation> makes from one direction and{" "}
+              <Annotation links={A.polyvagal}>polyvagal-informed somatic work</Annotation> makes from another.
+              The{" "}
+              <Annotation links={A.buddhismIFS}>dharma traditions</Annotation> have been pointing at it for two
+              and a half thousand years, and have a word for it: <em>anatta</em>, no-self. NVC translates
+              between them with a small, portable grammar.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               Treat NVC less as a tradition of its own and more as a passage between rooms — between IFS and
               codependence recovery, between somatic trauma work and anarchist mediation, between{" "}
               <Annotation links={A.korzybski}>Korzybski's general semantics</Annotation> and the dharma
-              traditions that have been pointing at the same thing for two and a half thousand years. Most of
+              traditions. Most of
               its actual value, lived inside, is in this translator role. The bigger lineages give you the
               territory — parts and exiles in IFS, activation and shutdown in somatics, restorative process in
               anarchist mediation — without necessarily giving you the actual sentence to say to the person
-              across the table when you're standing in any of that territory. NVC supplies the sentence. The
-              people who have hardened it into a primary identity have mostly missed what it is for; the ones
-              who hold it lightly inside a larger life tend to do better with it.
+              across the table when you're standing in any of that territory. NVC supplies the sentence.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               For the reader arriving with no other tradition in hand — just a skeptical mind and a body that's
@@ -1607,8 +1572,7 @@ export default function Home() {
               the other practices later, this connects to them.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              Treat NVC as one tool among several. The people who become insufferable with it are usually the
-              ones who have decided it is the only tool they own. The four-step gives way, eventually, to
+              It's one tool among several. The people who become insufferable with it are usually the ones who have decided it is the only tool they own. The four-step gives way, eventually, to
               something closer to fluid speech — but only because by then you're pulling from somatic work, from
               grief, from the parts of you that aren't on speaking terms with the parts that learned NVC at the
               workshop. It doesn't replace boundaries, doesn't replace trauma therapy, doesn't replace the
@@ -1733,12 +1697,7 @@ export default function Home() {
               The fights don't disappear. What changes is what they're about.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              What earns the practice its keep, beyond the operative fact that it works, is what kind of stance
-              toward another person it requires. NVC is one of the few practices currently available to ordinary
-              humans that takes seriously the idea that the person across from you has an interior that is real,
-              that is theirs, and that isn't yours to manage or correct. The same goes for your interior. You're
-              allowed to be in there — in the body, in the present, with your actual needs — and you're allowed,
-              if it comes to that, to want things out loud.
+              What earns the practice its keep is what kind of stance toward another person it requires. NVC takes seriously the idea that the person across from you has an interior that is real, that is theirs, and that isn't yours to manage or correct. The same goes for your interior. You're allowed to be in there — in the body, in the present, with your actual needs — and to want things out loud.
             </p>
           </FadeIn>
 

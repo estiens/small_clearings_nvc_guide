@@ -17,7 +17,7 @@ The pseudo-feeling — _attacked, ignored, dismissed, abandoned, used, disrespec
 
 This is normal. People who've been practicing for thirty years still do it. The difference is they tend to catch it faster, sometimes before the words are out.
 
-They keep coming anyway, delivering a finding about someone else when what the body actually needed was a report from itself. Run the translation before you open your mouth.
+The charges keep coming anyway, delivering a finding about someone else when what the body actually needed was a report from itself. Run the translation before you open your mouth.
 
 // ── Translation chart — own page, out of the prose flow ──────────────────────
 
@@ -58,13 +58,13 @@ They keep coming anyway, delivering a finding about someone else when what the b
 
 #v(0.6em)
 
-#callout[If the verdict is also a structural fact — the institution really did dismiss you, the boss really is doing what you said — the table is not asking you to translate that away. The personal grammar and the political work run on different tracks, and the political one is sometimes the one that has to happen first.]
+#callout[If the verdict is also a structural fact — the institution really did dismiss you, the boss really is doing what you said — the practice isn't asking you to translate that away. The personal grammar and the political work run on different tracks, and the political one is sometimes the one that has to happen first.]
 
 #pagebreak(weak: false)
 
 // ── Back to prose ─────────────────────────────────────────────────────────────
 
-The reason it matters that _attacked_ is not a feeling has nothing to do with grammar. Saying _you attacked me_ puts the entire drama inside the other person's character. They will defend. You will press. The conversation becomes about whether they are an attacker and whether you are a person who exaggerates. What was actually going on — that you are hurt, that something old got touched, that you wanted closeness and got distance — never makes it onto the table.
+The reason it matters that _attacked_ is not a feeling isn't grammar pedantry. Saying _you attacked me_ puts the entire drama inside the other person's character. They will defend. You will press. The conversation becomes about whether they are an attacker and whether you are a person who exaggerates. What was actually going on — that you are hurt, that something old got touched, that you wanted closeness and got distance — never makes it onto the table.
 
 Compare _I feel like you don't care_ to _I am hurt, and I am longing to feel like I matter to you._
 
@@ -111,13 +111,13 @@ The need is the _why_ beneath the feeling. You feel hollow because something is 
 
 How sure are you, right now, that the thing you just called a feeling actually is one? You've been wrong about this before. You've called resentment what turned out to be grief that hadn't been allowed to cry. You've called _fine_ a state you decided to stop looking into.
 
-First: anger is a signal. Sometimes the most trustworthy signal you have. The consuming kind — the kind that leaves you in the bathtub unknotting your own muscles, the kind that has you screaming until there is nothing left — is reporting one thing: _harm is being done here, and it must be acknowledged._
+Anger is a signal. Sometimes the most trustworthy signal you have. The consuming kind — the kind that leaves you in the bathtub unknotting your own muscles, the kind that has you screaming until there is nothing left — is reporting one thing: _harm is being done here, and it must be acknowledged._
 
 Rosenberg calls anger a _thinking event_ — the body's response to a story you are telling about wrongness. Useful framing for some kinds of anger. Not the whole picture. Sometimes the anger is not downstream of a story; the alarm is going off because the alarm is what the situation requires. Anger gives accurate information most of the time. It just usually needs translation before the people in the room can hear what it's actually saying.
 
 NVC doesn't ask you to abandon the anger. It asks you to put words on it — words that let the harm get named, the need stated, the moment real enough that another person could meet it. _I am furious. Harm has been done. I need it acknowledged._ The heat is in those sentences. The rage now has language attached.
 
-Sometimes the anger underneath is fear — of losing the connection, or that turning soft will get you killed in the household you grew up in. Sometimes it's grief that hasn't been allowed to weep yet. Or humiliation, the body's response to being made small in public. Or a much older anger on loan from someone in your family who never got to feel theirs — running its old program through you, decades later.
+Sometimes the anger underneath is fear — of losing the connection, or that turning soft will get you killed in the household you grew up in. Sometimes it's humiliation, the body's response to being made small in public. Or a much older anger on loan from someone in your family who never got to feel theirs — running its old program through you, decades later.
 
 And sometimes none of that. Sometimes the harm detector is just doing the job it was built for, and the wrong move is talking yourself out of it before you've heard it through.
 
@@ -135,7 +135,7 @@ What this anger needs is to be heard before it has to take the wheel at volume e
 
 #fleuron-break
 
-The specific shapes vary: fear of losing the connection, fear of being seen and rejected, fear of one's own anger in households where anger had a body count, fear of becoming the parent, fear that is the body remembering something the mind has agreed to forget. They feel different from the inside because they are different. A lot of the work, quietly, is just slowing down enough to notice which one is actually in the room with you tonight.
+The shapes vary: fear of being seen and rejected, fear of one's own anger in households where anger had a body count, fear of becoming the parent, fear that is the body remembering something the mind has agreed to forget. They feel different from the inside because they are different. A lot of the work, quietly, is just slowing down enough to notice which one is actually in the room with you tonight.
 
 Here is a sentence you are allowed to say out loud: _I don't know what I feel._
 

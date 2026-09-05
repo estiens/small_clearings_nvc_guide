@@ -37,7 +37,7 @@ That's all the shift is. The hurt getting faster at finding its words.
 
 The fights don't disappear. What changes is what they're about.
 
-What earns the practice its keep, beyond the operative fact that it works, is what kind of stance toward another person it requires. NVC is one of the few practices currently available to ordinary humans that takes seriously the idea that the person across from you has an interior that is real, that is theirs, and that isn't yours to manage or correct. The same goes for your interior. You're allowed to be in there — in the body, in the present, with your actual needs — and you're allowed, if it comes to that, to want things out loud.
+What earns the practice its keep is what kind of stance toward another person it requires. NVC takes seriously the idea that the person across from you has an interior that is real, that is theirs, and that isn't yours to manage or correct. The same goes for your interior. You're allowed to be in there — in the body, in the present, with your actual needs — and to want things out loud.
 
 #divider
 

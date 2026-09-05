@@ -5,7 +5,7 @@
 
 #dropcap("M")[ost of the work of NVC happens before anyone hears anything come out of your mouth.]
 
-There is a gap. Between when your friend says _I just don't think you respect me_ and the answer that finally leaves your face. Three seconds, usually. Sometimes the rest of the conversation. Sometimes the text sits on your phone for half an hour while your thumb hovers and you cycle through six versions of an answer. Sometimes the thing your boss said in the meeting becomes an email you write that night, after rewriting the second sentence four times. Most of the practice happens in those gaps — alone, with the version of you that gets loud when there is no one watching.
+There is a gap. Between when your friend says _I just don't think you respect me_ and the answer that finally leaves your face. Three seconds, usually. Sometimes the rest of the conversation. Sometimes the text sits on your phone for half an hour while your thumb hovers and you cycle through six versions of an answer. Sometimes the thing your boss said in the meeting becomes an email you write that night, after rewriting the second sentence four times. It happens in those gaps — alone, with the version of you that gets loud when there is no one watching.
 
 The first move is a pause. Not a long one. Long enough to ask:
 
@@ -21,11 +21,11 @@ Try this one. _I am feeling insecure tonight, and I am longing for some reassura
 
 That sentence doesn't require a thirty-minute investigation of where the insecurity is from — your mother, your last relationship, the haircut, the lighting, the third glass of wine, the article about hormones, or all six at once. Sometimes the feeling is the feeling and the need is the need and the work is to say it. The historical research can wait, or happen later, or never happen at all. Right now, in your kitchen, what you have is enough.
 
-This is, counter-intuitively, one of the harder moves to learn. Because the real trap, for many of us, isn't failing to find the story. The real trap is digging into the story when there was nothing in it that actually needed digging up.
+This is one of the harder moves to learn. The trap isn't failing to find the story. It's excavating a story that had nothing in it.
 
 *When the thinking is the avoidance.*
 
-Thoughtful people, the readers of this kind of booklet most of all, run their own version of this trap. _Let me figure out why I am feeling this_ becomes the more sophisticated way of saying _let me not say what I am feeling._ The analysis works as a way to stay in the head and out of the body, out of the room, out of the request. Therapy and NVC and IFS and somatics and astrology and your friend's podcast all come pre-installed with permission to keep digging instead of speaking. The dig turns into the new performance.
+Thoughtful people, the readers of this kind of booklet most of all, run their own version of this trap. _Let me figure out why I am feeling this_ becomes the more sophisticated way of saying _let me not say what I am feeling._ The analysis works as a way to stay in the head and out of the body, out of the room, out of the request. Therapy and NVC and IFS and somatics and astrology and your friend's podcast all come pre-installed with permission to keep excavating instead of speaking. The excavation turns into the new performance.
 
 The check is small. _Could I just say the feeling and the need now, here, to this person, and let the conversation happen from there?_ If yes, do that. The story can still be there afterward — it just doesn't have to be the first thing through the door.
 
@@ -49,9 +49,9 @@ This isn't the positive-thinking move. Positive thinking installs a sentence tha
 
 Given that voice consistently for long enough, something about the interior shifts. People who have been at this for a couple of decades report sounding different to themselves than they did at the start, without quite being able to point to the day it changed.
 
-Sarah Peyton calls the part of you that learns to do this the _Resonating Self-Witness._ It is a part you are deliberately cultivating, in the same way one might cultivate a meditation practice or a dance form — slowly, by repetition, with no measurable progress on most days and a different person at the end of a year.
+Sarah Peyton calls the part of you that learns to do this the _Resonating Self-Witness._ It is a part you are deliberately cultivating, the way you'd cultivate a meditation practice or a dance form — slowly, by repetition, with no measurable progress on most days and a different person at the end of a year.
 
-What it sounds like, lived from the inside, is not the absence of harshness. The harshness still shows up. Another voice is in the room when it does, already listening for it. After enough practice, the witness picks up the shift in the body before the inner critic finishes its sentence — sometimes before the critic has gotten its first word out. The chest tightens. Something starts to move toward _you idiot._ The witness gets there first: _something just got hot. What is it._ The translation begins before the attack does.
+Lived from the inside, it doesn't sound like the harshness is gone. The harshness still shows up. Another voice is in the room when it does, already listening for it. After enough practice, the witness picks up the shift in the body before the inner critic finishes its sentence — sometimes before the critic has gotten its first word out. The chest tightens. Something starts to move toward _you idiot._ The witness gets there first: _something just got hot. What is it._ The translation begins before the attack does.
 
 The harshness has somewhere to be received now. It doesn't run the room the way it used to.
 
@@ -79,11 +79,11 @@ The walking-it-off part, when it gets the floor: _I am exhausted. I need this to
 
 Same longing, two costumes. Some older part of you has been waiting a long time for things with your sister to stop costing this much. The fight between the two parts was a fight about strategy — call now vs. wait it out — and the strategy fight had been running so loud that the actual want, which is just rest, never made it onto the table. Once it does, neither strategy has to win. Whoever writes back tomorrow is quieter than either of them.
 
-You don't have to commit to either lineage to use the move. The small portable grammar of feelings and needs is most useful as a hinge between bigger traditions, not as a religion in its own right.
+You don't have to commit to either lineage to use the move.
 
-Feelings run their course; the interpretation shifts after. Often you don't need to know why. The feeling passes. The need, named, gets met or it doesn't. You move on.
+Feelings run their course; the interpretation shifts after. Often you don't need to know why.
 
-Most often, when the pause has done its work and the feeling has been found, what's left is the need. _Connection. Rest. A say in your own life. Mattering. To be seen. Solitude. Care._
+Most often, when the pause has done its work and the feeling has been found, what's left is the need. It's the same short list every time.
 
 Speak from there. Or don't speak yet, because the speaking can come later, and right now what's needed is a breath, a walk, a bowl of soup, the second hour of sleep you had been refusing yourself.
 
