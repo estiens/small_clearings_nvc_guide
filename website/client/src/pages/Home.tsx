@@ -454,12 +454,12 @@ export default function Home() {
                 I feel like you don't care.
               </div>
               <p>
-                Try saying it out loud. Notice that the word <em>feel</em> is doing none of the work the sentence
+                Try saying it out loud. The word <em>feel</em> is doing none of the work the sentence
                 pretends it is. What follows is not a feeling. It is an accusation in soft clothing — a verdict
                 on another person, dressed up as an emotional disclosure.
               </p>
               <p style={{ marginTop: "1.2rem" }}>
-                Most of us live inside this trap most of the time.
+                Most of us live inside this trap.
               </p>
               <p style={{ marginTop: "1.2rem" }}>
                 <em>I feel attacked. I feel ignored. I feel manipulated. I feel dismissed. I feel like you're not
@@ -565,7 +565,7 @@ export default function Home() {
               </p>
               <p style={{ marginTop: "1.2rem" }}>
                 Now look at that second sentence again. <em>I am longing to feel like I matter to you.</em>{" "}
-                Notice what just happened. "Feel like I matter to you" is doing the same trick "feel attacked"
+                "Feel like I matter to you" is doing the same trick "feel attacked"
                 was doing, one level deeper — naming a story about what the other person is or isn't doing, in
                 language that sounds like a feeling. The body still isn't quite in it.
               </p>
@@ -584,7 +584,7 @@ export default function Home() {
                 might just be the absence of the low buzz of resentment that has been running for a year.
               </p>
               <p style={{ marginTop: "1.2rem" }}>
-                Both of you are doing the practice together now. Neither one is on the stand.
+                Both of you are doing the practice together now.
               </p>
             </div>
             <div className="dingmark">∗</div>
@@ -866,7 +866,7 @@ export default function Home() {
               cost has been editing the ask before it reaches your mouth for years.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              Here is the practice, applied: find the thing in the body first. Not the argument. Not the evidence
+              Find the thing in the body first. Not the argument. Not the evidence
               of how many times this has happened. The feeling, then the need
               underneath it — mattering, contact, reliability. <em>Being someone's plan-A at least
               occasionally</em> is one strategy for getting that. It isn't the need. Naming the difference is
@@ -1010,7 +1010,7 @@ export default function Home() {
               <strong>Lead with what you're hungry for, not what's missing.</strong>
             </p>
             <p style={{ marginTop: "1rem" }}>
-              Most of us, when we finally get the feeling and need out, lead with the gap. <em>I am hurt and I am
+              When we finally get the feeling and need out, we lead with the gap. <em>I am hurt and I am
               needing partnership.</em> True. Useful. There is a related sentence that does different work:{" "}
               <em>I am hurt — and what I am longing for is more of our days having a sense of partnership in them.</em>
             </p>
@@ -1082,7 +1082,7 @@ export default function Home() {
               Sometimes the feeling and the need are enough. The story underneath isn't always the homework.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              Try this one. <em>I am feeling insecure tonight, and I am longing for some reassurance that you
+              <em>I am feeling insecure tonight, and I am longing for some reassurance that you
               still find me attractive.</em>
             </p>
             <p style={{ marginTop: "1.2rem" }}>
@@ -1304,8 +1304,7 @@ export default function Home() {
               feeling. It doesn't respond to a precise word with cool eyes.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              So you are allowed to guess wrong. You are supposed to guess wrong sometimes. The friend corrects
-              you — <em>no, not exhausted, more like furious</em> — and now you are both closer to the actual
+              You guess wrong. The friend corrects you — <em>no, not exhausted, more like furious</em> — and now you are both closer to the actual
               thing than you were a minute ago. The wrong guess made room for the right one.
             </p>
           </FadeIn>
@@ -1501,7 +1500,7 @@ export default function Home() {
               I haven't found a documentary link between them.{" "}
               <Annotation links={A.rosenberg}>Rosenberg</Annotation> arrived at the
               small, lived version through clinical work, civil-rights organizing, and the practice of mediating
-              actual fights between actual people. The convergence is mine to notice, not his to claim. Someone, eventually, should write the comparative essay.
+              actual fights between actual people. The convergence is mine to notice, not his to claim. 
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               The reason this matters is that the language isn't just describing the speaker's interior. It's
@@ -1649,8 +1648,7 @@ export default function Home() {
               </p>
               <p style={{ marginTop: "1.2rem" }}>
                 You will do it badly tomorrow. You will do it badly six months from now, on a phone call you knew
-                was going to be hard, and then you will go home and brood about how badly you did it, and the
-                brooding will also be part of the practice, and that is fine.
+                was going to be hard, and then you will go home and brood about how badly you did it, and the brooding will also be part of the practice.
               </p>
               <p style={{ marginTop: "1.2rem" }}>
                 The noticing afterward, and the willingness to come back the next day, is most of what counts.
@@ -1719,8 +1717,7 @@ export default function Home() {
             <div className="practice-box">
               <span className="practice-title">Smallest Possible Practice</span>
               <p>
-                Next time you notice the sentence <em>I feel like you…</em> leaving your mouth or your mind, stop.
-                Place one hand on your sternum. Ask: <em>What is actually in my body right now?</em> Name one real
+                Next time you notice the sentence <em>I feel like you…</em> leaving your mouth or your mind, stop. A hand on your sternum, if that helps. Ask: <em>What is actually in my body right now?</em> Name one real
                 feeling and one need out loud to yourself before you speak to the other person. That stop is most
                 of the work.
               </p>

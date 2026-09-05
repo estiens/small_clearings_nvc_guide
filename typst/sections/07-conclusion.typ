@@ -5,7 +5,7 @@
 
 #dropcap("T")[his is the kind of thing you take up, rather than master. You do it badly, over and over, in actual conversations with actual people — including the conversations you have with yourself. The body learns the shape. The grammar starts to drift in the right direction without your having to think about it. The interior monologue softens, slowly, because the part of you that has been using the language of court has gradually been given other language to use. None of this happens fast. The time scale is closer to learning an instrument than reading a book. The thing changes you, eventually, because the language changes you, but the _eventually_ is the real word in that sentence.]
 
-You will do it badly tomorrow. You will do it badly six months from now, on a phone call you knew was going to be hard, and then you will go home and brood about how badly you did it, and the brooding will also be part of the practice, and that is fine.
+You will do it badly tomorrow. You will do it badly six months from now, on a phone call you knew was going to be hard, and then you will go home and brood about how badly you did it, and the brooding will also be part of the practice.
 
 The noticing afterward, and the willingness to come back the next day, is most of what counts.
 
@@ -46,7 +46,7 @@ What earns the practice its keep is what kind of stance toward another person it
 
   #v(0.5em)
 
-  Next time you notice the sentence _I feel like you…_ leaving your mouth or your mind, stop. Place one hand on your sternum. Ask: _What is actually in my body right now?_ Name one real feeling and one need out loud to yourself before you speak to the other person. That stop is most of the work.
+  Next time you notice the sentence _I feel like you…_ leaving your mouth or your mind, stop. A hand on your sternum, if that helps. Ask: _What is actually in my body right now?_ Name one real feeling and one need out loud to yourself before you speak to the other person. That stop is most of the work.
 
   #v(0.7em)
 

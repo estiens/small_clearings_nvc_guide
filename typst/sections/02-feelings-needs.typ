@@ -5,9 +5,9 @@
 
 _I feel like you don't care._
 
-#dropcap("T")[ry saying it out loud. Notice that the word _feel_ is doing none of the work the sentence pretends it is. What follows is not a feeling. It is an accusation in soft clothing — a verdict on another person, dressed up as an emotional disclosure.]
+#dropcap("T")[ry saying it out loud. The word _feel_ is doing none of the work the sentence pretends it is. What follows is not a feeling. It is an accusation in soft clothing — a verdict on another person, dressed up as an emotional disclosure.]
 
-Most of us live inside this trap most of the time.
+Most of us live inside this trap.
 
 _I feel attacked. I feel ignored. I feel manipulated. I feel dismissed. I feel like you're not even trying._ None of those are feelings. They're hypotheses about another person, smuggled across the border under a feeling's passport. Look at the sentences. Where is your body in any of them? It isn't. The other person is the entire sentence.
 
@@ -70,13 +70,13 @@ Compare _I feel like you don't care_ to _I am hurt, and I am longing to feel lik
 
 The second sentence is harder to say, and harder to defend against. You aren't delivering a verdict for them to answer; you're closer to reporting. The sentence also does something to the speaker — quietly, in the body, before anyone has replied. The body that delivers a finding about someone's character sits in a different state than the body that names its own hurt out loud.
 
-Now look at that second sentence again. _I am longing to feel like I matter to you._ Notice what just happened. _Feel like I matter to you_ is doing the same trick _feel attacked_ was doing one level deeper — naming a story about what the other person is or isn't doing, in language that sounds like a feeling. The body still isn't quite in it.
+Now look at that second sentence again. _I am longing to feel like I matter to you._ _Feel like I matter to you_ is doing the same trick _feel attacked_ was doing one level deeper — naming a story about what the other person is or isn't doing, in language that sounds like a feeling. The body still isn't quite in it.
 
 The form gets you closer in one pass. It doesn't get you all the way. What it does is hand the other person something they can meet rather than something they have to defend against. That opens the next move.
 
 Imagine the partner, instead of getting defensive, picks up the small opening and asks: _okay — what would I be doing differently if you felt like you mattered to me, and what would that feel like in your body?_ Now the dig keeps going. _Feel like I matter to you_ might unpack into _I want you to ask about my day before you start telling me about yours_, or _I want to know I'm in your plans for the weekend before Friday afternoon_, or _I want you to put your phone down when I'm talking._ The body-feeling underneath might be relief, or steadiness, or a small quiet joy at being met. It might just be the absence of the low buzz of resentment that has been running for a year.
 
-Both of you are doing the practice together now. Neither one is on the stand.
+Both of you are doing the practice together now.
 
 #divider
 

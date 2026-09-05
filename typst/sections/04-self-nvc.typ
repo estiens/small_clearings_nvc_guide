@@ -17,7 +17,7 @@ One thing about the pause that's easy to miss: the inner monologue gets _louder_
 
 Sometimes the feeling and the need are enough. The story underneath isn't always the homework.
 
-Try this one. _I am feeling insecure tonight, and I am longing for some reassurance that you still find me attractive._
+_I am feeling insecure tonight, and I am longing for some reassurance that you still find me attractive._
 
 That sentence doesn't require a thirty-minute investigation of where the insecurity is from — your mother, your last relationship, the haircut, the lighting, the third glass of wine, the article about hormones, or all six at once. Sometimes the feeling is the feeling and the need is the need and the work is to say it. The historical research can wait, or happen later, or never happen at all. Right now, in your kitchen, what you have is enough.
 

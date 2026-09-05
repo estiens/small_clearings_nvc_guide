@@ -27,7 +27,7 @@ What it sounds like in words, when there are words, is often a question. _Are yo
 
 Sarah Peyton's work turns on this: warmth and resonance do more than precision. A wrong guess offered warmly does more for the body than the right word delivered without it. The body responds to the warmth aimed at the rough vicinity of the feeling. It doesn't respond to a precise word with cool eyes.
 
-So you are allowed to guess wrong. You are supposed to guess wrong sometimes. The friend corrects you — _no, not exhausted, more like furious_ — and now you are both closer to the actual thing than you were a minute ago. The wrong guess made room for the right one.
+You guess wrong. The friend corrects you — _no, not exhausted, more like furious_ — and now you are both closer to the actual thing than you were a minute ago. The wrong guess made room for the right one.
 
 #divider
 

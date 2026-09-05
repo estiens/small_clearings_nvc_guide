@@ -57,7 +57,7 @@ _Dropped. A little invisible._ Both of those are still stories about her — whe
 
 You've never said this out loud. The version of you who learned early that wanting things has a cost has been editing the ask before it reaches your mouth for years.
 
-Here is the practice, applied: find the thing in the body first. Not the argument. Not the evidence of how many times this has happened. The feeling, then the need underneath it — mattering, contact, reliability. _Being someone's plan-A at least occasionally_ is one strategy for getting that. It isn't the need. Naming the difference is what keeps the conversation from turning into a negotiation over one specific concession.
+Find the thing in the body first. Not the argument. Not the evidence of how many times this has happened. The feeling, then the need underneath it — mattering, contact, reliability. _Being someone's plan-A at least occasionally_ is one strategy for getting that. It isn't the need. Naming the difference is what keeps the conversation from turning into a negotiation over one specific concession.
 
 Then the request. _You always cancel on me_ is a prosecution, not a request. _Are you sure you can make it next time?_ is pre-emptive surrender dressed as a question. A real request is concrete enough that she can genuinely answer it: _Would you be willing to put something in the calendar for next month and actually hold it — not maybe, not let me check, but hold it?_
 
@@ -107,7 +107,7 @@ Once you can ask cleanly and walk when you need to, a quieter grief arrives. You
 
 *Lead with what you're hungry for, not what's missing.*
 
-Most of us, when we finally get the feeling and need out, lead with the gap. _I am hurt and I am needing partnership._ True. Useful. There is a related sentence that does different work: _I am hurt — and what I am longing for is more of our days having a sense of partnership in them._
+When we finally get the feeling and need out, we lead with the gap. _I am hurt and I am needing partnership._ True. Useful. There is a related sentence that does different work: _I am hurt — and what I am longing for is more of our days having a sense of partnership in them._
 
 The longing form points at what you'd be moving toward if there were more of it. Most of the time the thing you want isn't the disappearance of the bad version; it's the presence of a better one.
 
