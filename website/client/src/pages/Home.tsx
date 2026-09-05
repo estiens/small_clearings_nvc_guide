@@ -487,7 +487,7 @@ export default function Home() {
                 tend to catch it faster, sometimes before the words are out.
               </p>
               <p style={{ marginTop: "1.2rem" }}>
-                The charges keep coming anyway, delivering a finding about someone else when what the body actually needed was a report from itself. Run the translation before you open your mouth.
+                The charges keep coming anyway, delivering a finding about someone else when what the body needed was a report from itself. Run the translation before you open your mouth.
               </p>
             </div>
           </FadeIn>
@@ -577,8 +577,7 @@ export default function Home() {
               </p>
               <p style={{ marginTop: "1.2rem" }}>
                 Imagine the partner, instead of getting defensive, picks up the small opening and asks:{" "}
-                <em>okay — what would I be doing differently if you felt like you mattered to me, and what
-                would that actually feel like in your body?</em> Now the dig keeps going. "Feel like I matter
+                <em>okay — what would I be doing differently if you felt like you mattered to me, and what would that feel like in your body?</em> Now the dig keeps going. "Feel like I matter
                 to you" might unpack into <em>I want you to ask about my day before you start telling me
                 about yours</em>, or <em>I want to know I'm in your plans for the weekend before Friday
                 afternoon</em>, or <em>I want you to put your phone down when I'm talking.</em> The
@@ -647,7 +646,7 @@ export default function Home() {
           <FadeIn delay={250}>
             <div className="dingmark">∗</div>
             <p>
-              How sure are you, right now, that the thing you just called a feeling actually is one? You've been
+              How sure are you, right now, that the thing you just called a feeling is one? You've been
               wrong about this before. You've called resentment what turned out to be grief that hadn't been
               allowed to cry. You've called <em>fine</em> a state you decided to stop looking into.
             </p>
@@ -716,8 +715,7 @@ export default function Home() {
               The shapes vary: fear of being seen and rejected, fear of
               one's own anger in households where anger had a body count, fear of becoming the parent, fear that
               is the body remembering something the mind has agreed to forget. They feel different from the
-              inside because they are different. A lot of the work, quietly, is just slowing down enough to
-              notice which one is actually in the room with you tonight.
+              inside because they are different. A lot of the work, quietly, is just slowing down enough to notice which one is in the room with you tonight.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               Here is a sentence you are allowed to say out loud: <em>I don't know what I feel.</em>
@@ -914,10 +912,9 @@ export default function Home() {
               you are wrong</em> — but now with a nonviolent communication practice behind it.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              Notice what has not actually been established: that the person doing the chasing is calm. They're
+              Notice what has not been established: that the person doing the chasing is calm. They're
               not calm. They're screaming. They're in pursuit. <em>Calm</em> in this formula is not a description
-              of an emotional state; it's a badge handed to whoever invokes NVC grammar, regardless of what their
-              nervous system is actually doing. You don't have to be regulated to claim the calm position. You
+              of an emotional state; it's a badge handed to whoever invokes NVC grammar, regardless of what their nervous system is doing. You don't have to be regulated to claim the calm position. You
               only have to be using the right vocabulary while the other person is using the wrong one.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
@@ -1025,7 +1022,7 @@ export default function Home() {
               one opens. Sometimes it doesn't.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              The grief that comes with naming an unmet need is part of what the form is doing. The willingness to feel what you actually need — even when the need isn't going to be met, especially then — is most of what the form is for. The need shows up again later, in a different conversation, with someone who has more capacity.
+              The grief that comes with naming an unmet need is part of what the form is doing. The willingness to feel what you need — even when the need isn't going to be met, especially then — is most of what the form is for. The need shows up again later, in a different conversation, with someone who has more capacity.
             </p>
           </FadeIn>
         </div>
@@ -1165,7 +1162,7 @@ export default function Home() {
             <p style={{ marginTop: "1.2rem" }}>
               You don't have to fight it. You don't have to silence it. You can do the same translation move on
               it that you would do on anyone else. <em>Something in me is afraid. Something in me is trying to
-              keep me safe by getting there first. What does that part actually need.</em> The internal monologue
+              keep me safe by getting there first. What does that part need.</em> The internal monologue
               softens because the critic stops being the only voice in the room. Other voices — calmer, more
               accurate, usually quieter at first — start having space to speak.
             </p>
@@ -1184,8 +1181,7 @@ export default function Home() {
               <em>which part is this?</em> NVC asks <em>what does this part actually feel, and what does it need?</em>
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              The two moves tend to amplify each other in practice. Once a part is no longer the whole self, you
-              can locate what it actually feels and needs without being swept under by it. Once it has the grammar,
+              The two moves tend to amplify each other in practice. Once a part is no longer the whole self, you can locate what it feels and needs without being swept under by it. Once it has the grammar,
               it can be heard inside the system — not just noticed, but understood in its own terms by the rest of
               you. Either practice can address the same internal moment, and people who use both tend to stop
               noticing where the seam is.
@@ -1198,7 +1194,7 @@ export default function Home() {
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               Step one is to ask each part to step back far enough that you're not being swept under by either.
-              Step two is to ask each one — separately — what it actually feels and what it actually needs.
+              Step two is to ask each one — separately — what it actually feels and what it needs.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               The calling-now part, when it gets the floor: <em>I am furious. I need this to be over.</em>
@@ -1243,8 +1239,7 @@ export default function Home() {
             <div style={{ marginTop: "2rem" }}>
               <p>
                 A friend tells you something hard. Their dog died, or their boss humiliated them, or the thing
-                they've been afraid of for six months turned out to be true. You open your mouth. What comes out,
-                in most rooms, isn't actually a response to what was said.
+                they've been afraid of for six months turned out to be true. You open your mouth. What comes out, in most rooms, isn't a response to what was said.
               </p>
               <p style={{ marginTop: "1.2rem" }}>
                 Watch yourself for the move where you start delivering a small theory of why this happened —
@@ -1659,8 +1654,7 @@ export default function Home() {
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               The point is connection. Not compliance. Not the right sentences. Not getting your partner to come
-              around. Sometimes the fight just loses its grip in the middle — because you've noticed the person
-              across from you isn't actually something for you to render permanent. They are a whole person. So
+              around. Sometimes the fight just loses its grip in the middle — because you've noticed the person across from you isn't something for you to render permanent. They are a whole person. So
               are you. The courtroom you'd been running doesn't have a case anymore.
             </p>
             <div className="dingmark">∗</div>

@@ -75,7 +75,7 @@ It didn't land. But they laughed inwardly. That felt sane.
 
 _Nothing true is ever said in anger_ — a paraphrase of a common workshop trope, not a sentence Rosenberg wrote — is the old dominator move with new vocabulary. It performs the same structural sleight-of-hand as the is-of-identity: _I am calm, therefore I am right; you are angry, therefore you are wrong_ — but now with a nonviolent communication practice behind it.
 
-Notice what has not actually been established: that the person doing the chasing is calm. They're not calm. They're screaming. They're in pursuit. _Calm_ in this formula is not a description of an emotional state; it's a badge handed to whoever invokes NVC grammar, regardless of what their nervous system is actually doing. You don't have to be regulated to claim the calm position. You only have to be using the right vocabulary while the other person is using the wrong one.
+Notice what has not been established: that the person doing the chasing is calm. They're not calm. They're screaming. They're in pursuit. _Calm_ in this formula is not a description of an emotional state; it's a badge handed to whoever invokes NVC grammar, regardless of what their nervous system is doing. You don't have to be regulated to claim the calm position. You only have to be using the right vocabulary while the other person is using the wrong one.
 
 The person demanding NVC compliance while pursuing you is doing something more violent than someone who simply yells. They are enforcing a unilateral disarmament in the same sympathetic activation they are accusing you of. Your anger is rendered illegitimate by the grammar. Their behavior, at any volume, vanishes into the background as the unremarkable default. Tone policing is the name for the move, when it has a name. It doesn't require conscious malice to operate. It works by shifting the entire conversation from _what is being done_ to _how you are reacting to it_. The harm becomes invisible. Your response to the harm is what is now on trial. If you cooperate — soften your tone, reach for the four-step, try to comply — the behavior that prompted the response is retroactively vindicated by your compliance. Your trying is offered as proof that you were the problem.
 
@@ -117,4 +117,4 @@ Most introductory material skips the part that comes next: there's grief built i
 
 #pullquote[The grief that comes with naming an unmet need is part of what the form is doing.]
 
-The willingness to feel what you actually need — even when the need isn't going to be met, especially then — is most of what the form is for. The need shows up again later, in a different conversation, with someone who has more capacity.
+The willingness to feel what you need — even when the need isn't going to be met, especially then — is most of what the form is for. The need shows up again later, in a different conversation, with someone who has more capacity.

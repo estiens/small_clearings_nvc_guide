@@ -7,7 +7,7 @@
 A friend tells you something hard. Their dog died, or their boss humiliated them, or the thing they've been afraid of for six months turned out to be true. You open your mouth.
 ]
 
-What comes out, in most rooms, isn't actually a response to what was said.
+What comes out, in most rooms, isn't a response to what was said.
 
 Watch yourself for the move where you start delivering a small theory of why this happened — _well, what probably happened is…_ — complete with reasonable people on both sides. The friend didn't need a theory. The friend needed somebody to be in the room with them.
 

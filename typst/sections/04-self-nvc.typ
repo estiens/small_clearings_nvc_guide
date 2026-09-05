@@ -59,7 +59,7 @@ The harshness has somewhere to be received now. It doesn't run the room the way 
 
 The inner critic is one part of you among others. Usually a part that learned somewhere young that being harsh with yourself first was the only way to head off being harshly punished by someone else. The voice you have been mistaking for yourself is, on inspection, a frightened protector running a strategy that worked once. It's doing its best. It's wrong about what's currently required.
 
-You don't have to fight it. You don't have to silence it. You can do the same translation move on it that you would do on anyone else. _Something in me is afraid. Something in me is trying to keep me safe by getting there first. What does that part actually need._ The internal monologue softens because the critic stops being the only voice in the room. Other voices — calmer, more accurate, usually quieter at first — start having space to speak.
+You don't have to fight it. You don't have to silence it. You can do the same translation move on it that you would do on anyone else. _Something in me is afraid. Something in me is trying to keep me safe by getting there first. What does that part need._ The internal monologue softens because the critic stops being the only voice in the room. Other voices — calmer, more accurate, usually quieter at first — start having space to speak.
 
 #divider
 
@@ -67,11 +67,11 @@ You don't have to fight it. You don't have to silence it. You can do the same tr
 
 The two practices do different operations on the same internal moment. IFS works by helping the part that has been driving the bus step back from the wheel. NVC works by giving the part — once it has stepped back, or while it's still up there — a precise grammar to speak in. IFS asks _which part is this?_ NVC asks _what does this part actually feel, and what does it need?_
 
-The two moves tend to amplify each other in practice. Once a part is no longer the whole self, you can locate what it actually feels and needs without being swept under by it. Once it has the grammar, it can be heard inside the system — not just noticed, but understood in its own terms by the rest of you. Either practice can address the same internal moment, and people who use both tend to stop noticing where the seam is.
+The two moves tend to amplify each other in practice. Once a part is no longer the whole self, you can locate what it feels and needs without being swept under by it. Once it has the grammar, it can be heard inside the system — not just noticed, but understood in its own terms by the rest of you. Either practice can address the same internal moment, and people who use both tend to stop noticing where the seam is.
 
 Tuesday night. Your sister's text has been sitting on your phone for three days. Two parts of you have been at war about it. One wants to call her right now and have it out — get clarity, get this over with, get the not-knowing out of your body. The other wants to put the phone face-down and walk it off — give it another week, see if it gets less weird on its own.
 
-Step one is to ask each part to step back far enough that you're not being swept under by either. Step two is to ask each one — separately — what it actually feels and what it actually needs.
+Step one is to ask each part to step back far enough that you're not being swept under by either. Step two is to ask each one — separately — what it actually feels and what it needs.
 
 The calling-now part, when it gets the floor: _I am furious. I need this to be over._
 

@@ -17,7 +17,7 @@ The pseudo-feeling — _attacked, ignored, dismissed, abandoned, used, disrespec
 
 This is normal. People who've been practicing for thirty years still do it. The difference is they tend to catch it faster, sometimes before the words are out.
 
-The charges keep coming anyway, delivering a finding about someone else when what the body actually needed was a report from itself. Run the translation before you open your mouth.
+The charges keep coming anyway, delivering a finding about someone else when what the body needed was a report from itself. Run the translation before you open your mouth.
 
 // ── Translation chart — own page, out of the prose flow ──────────────────────
 
@@ -74,7 +74,7 @@ Now look at that second sentence again. _I am longing to feel like I matter to y
 
 The form gets you closer in one pass. It doesn't get you all the way. What it does is hand the other person something they can meet rather than something they have to defend against. That opens the next move.
 
-Imagine the partner, instead of getting defensive, picks up the small opening and asks: _okay — what would I be doing differently if you felt like you mattered to me, and what would that actually feel like in your body?_ Now the dig keeps going. _Feel like I matter to you_ might unpack into _I want you to ask about my day before you start telling me about yours_, or _I want to know I'm in your plans for the weekend before Friday afternoon_, or _I want you to put your phone down when I'm talking._ The body-feeling underneath might be relief, or steadiness, or a small quiet joy at being met. It might just be the absence of the low buzz of resentment that has been running for a year.
+Imagine the partner, instead of getting defensive, picks up the small opening and asks: _okay — what would I be doing differently if you felt like you mattered to me, and what would that feel like in your body?_ Now the dig keeps going. _Feel like I matter to you_ might unpack into _I want you to ask about my day before you start telling me about yours_, or _I want to know I'm in your plans for the weekend before Friday afternoon_, or _I want you to put your phone down when I'm talking._ The body-feeling underneath might be relief, or steadiness, or a small quiet joy at being met. It might just be the absence of the low buzz of resentment that has been running for a year.
 
 Both of you are doing the practice together now. Neither one is on the stand.
 
@@ -109,7 +109,7 @@ The need is the _why_ beneath the feeling. You feel hollow because something is 
 
 #divider
 
-How sure are you, right now, that the thing you just called a feeling actually is one? You've been wrong about this before. You've called resentment what turned out to be grief that hadn't been allowed to cry. You've called _fine_ a state you decided to stop looking into.
+How sure are you, right now, that the thing you just called a feeling is one? You've been wrong about this before. You've called resentment what turned out to be grief that hadn't been allowed to cry. You've called _fine_ a state you decided to stop looking into.
 
 Anger is a signal. Sometimes the most trustworthy signal you have. The consuming kind — the kind that leaves you in the bathtub unknotting your own muscles, the kind that has you screaming until there is nothing left — is reporting one thing: _harm is being done here, and it must be acknowledged._
 
@@ -135,7 +135,7 @@ What this anger needs is to be heard before it has to take the wheel at volume e
 
 #fleuron-break
 
-The shapes vary: fear of being seen and rejected, fear of one's own anger in households where anger had a body count, fear of becoming the parent, fear that is the body remembering something the mind has agreed to forget. They feel different from the inside because they are different. A lot of the work, quietly, is just slowing down enough to notice which one is actually in the room with you tonight.
+The shapes vary: fear of being seen and rejected, fear of one's own anger in households where anger had a body count, fear of becoming the parent, fear that is the body remembering something the mind has agreed to forget. They feel different from the inside because they are different. A lot of the work, quietly, is just slowing down enough to notice which one is in the room with you tonight.
 
 Here is a sentence you are allowed to say out loud: _I don't know what I feel._
 
