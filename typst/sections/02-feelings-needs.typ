@@ -86,7 +86,7 @@ In NVC, needs aren't the things you want from a particular person on a particula
 
 Mattering. Being seen. Rest. Belonging. Solitude. A say in your own life. Safety. Contact. Meaning. Play. Contribution. These are the things that, if you've gone without one of them for too long, you start seeing the absence everywhere else.
 
-The need is the _why_ beneath the feeling. You feel hollow because something is hungry for connection. You feel taut because something is fighting for respect — for _mattering_, more honestly. You feel the low buzz of resentment because something has been quietly trading its own rest for someone else's comfort and the bill has come due. The person across from you is the occasion for these. They didn't manufacture any of them, and couldn't single-handedly fill them if they tried. This isn't letting anyone off the hook. The ache is yours; you're the only one who can actually do anything with it.
+The need is the _why_ beneath the feeling. You feel hollow because something is hungry for connection. You feel taut because something is fighting for respect — for _mattering_, more honestly. You feel the low buzz of resentment because something has been quietly trading its own rest for someone else's comfort and the bill has come due. The person across from you is the occasion for these. They didn't manufacture any of them, and couldn't single-handedly fill them if they tried. This isn't letting anyone off the hook. Other people can owe you repair, and sometimes they are the only ones who can make it. But the ache is yours to name, and naming it is the part nobody can do on your behalf.
 
 #data-table(
   columns: (auto, 1fr),

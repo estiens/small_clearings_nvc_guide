@@ -67,4 +67,4 @@ The four-step assumes a body that can find a feeling and ask for a need. When th
 
 #dingbat-line
 
-#pullquote-display[Most of what you have to do is stay.]
+#pullquote-display[Most of listening is resisting the urge to leave the moment.]

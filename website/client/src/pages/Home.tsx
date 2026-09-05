@@ -610,8 +610,7 @@ export default function Home() {
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               The person across from you is the occasion for these. They didn't manufacture any of them, and
-              couldn't single-handedly fill them if they tried. This isn't letting anyone off the hook. The ache
-              is yours; you're the only one who can actually do anything with it.
+              couldn't single-handedly fill them if they tried. This isn't letting anyone off the hook. Other people can owe you repair, and sometimes they are the only ones who can make it. But the ache is yours to name, and naming it is the part nobody can do on your behalf.
             </p>
           </FadeIn>
 
@@ -1399,7 +1398,7 @@ export default function Home() {
               substitute for <em>the safety it needs to work.</em> That's where to go next.
             </p>
             <div className="pull-quote" style={{ marginTop: "2rem" }}>
-              Most of what you have to do is stay.
+              Most of listening is resisting the urge to leave the moment.
             </div>
           </FadeIn>
         </div>
@@ -1445,7 +1444,9 @@ export default function Home() {
               <p style={{ marginTop: "1.2rem" }}>
                 <em>You didn't text me back for two days, and I am hurt, and I am longing for partnership</em>{" "}
                 doesn't render Elizabeth at all. It reports an event that happened in a body, in a moment, for a
-                reason. There's no permanence claim. There's no verdict.
+                reason. There's no permanence claim. There's no verdict. That isn't a guarantee of safety —
+                said to the wrong person, a longing named out loud is something they can mock, file away, or
+                use later. It just means nobody has been put on the stand for it.
               </p>
               <p style={{ marginTop: "1.2rem" }}>
                 The same grammar holds when you're the one who's been harmed. <em>She is an abuser</em> is the
