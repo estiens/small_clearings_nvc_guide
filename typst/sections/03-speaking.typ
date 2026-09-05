@@ -63,7 +63,7 @@ Then the request. _You always cancel on me_ is a prosecution, not a request. _Ar
 
 She can say yes. She can say she genuinely doesn't have the capacity right now. Either answer is something you can actually plan around. Both beat another three months of _it's fine._ _Fine_ keeps you stuck in a room with no exits, politely.
 
-A request doesn't guarantee a yes. That's exactly why it's a request and not a demand. You're handing another person real choice. For people who spent years swallowing their needs, the asking is the bigger risk — bigger than the managed performance of not-wanting it in the first place. It's also the version where anything new can happen.
+For people who spent years swallowing their needs, the asking is the bigger risk — bigger than the managed performance of not-wanting it in the first place. It's also the version where anything new can happen.
 
 #divider
 
@@ -79,7 +79,7 @@ It didn't land. But they laughed inwardly. That felt sane.
 
 _Nothing true is ever said in anger_ — a paraphrase of a common workshop trope, not a sentence Rosenberg wrote — is the old dominator move with new vocabulary. It performs the same structural sleight-of-hand as the is-of-identity: _I am calm, therefore I am right; you are angry, therefore you are wrong_ — but now with a nonviolent communication practice behind it.
 
-Notice what has not been established: that the person doing the chasing is calm. They're not calm. They're screaming. They're in pursuit. _Calm_ in this formula is not a description of an emotional state; it's a badge handed to whoever invokes NVC grammar, regardless of what their nervous system is doing. You don't have to be regulated to claim the calm position. You only have to be using the right vocabulary while the other person is using the wrong one.
+What has not been established: that the person doing the chasing is calm. They're not calm. They're screaming. They're in pursuit. _Calm_ in this formula is not a description of an emotional state; it's a badge handed to whoever invokes NVC grammar, regardless of what their nervous system is doing. You don't have to be regulated to claim the calm position. You only have to be using the right vocabulary while the other person is using the wrong one.
 
 The person demanding NVC compliance while pursuing you is doing something more violent than someone who simply yells. They are enforcing a unilateral disarmament in the same sympathetic activation they are accusing you of. Your anger is rendered illegitimate by the grammar. Their behavior, at any volume, vanishes into the background as the unremarkable default. Tone policing is the name for the move, when it has a name. It doesn't require conscious malice to operate. It works by shifting the entire conversation from _what is being done_ to _how you are reacting to it_. The harm becomes invisible. Your response to the harm is what is now on trial. If you cooperate — soften your tone, reach for the four-step, try to comply — the behavior that prompted the response is retroactively vindicated by your compliance. Your trying is offered as proof that you were the problem.
 

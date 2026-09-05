@@ -25,7 +25,7 @@ This is one of the harder moves to learn. The trap isn't failing to find the sto
 
 *When the thinking is the avoidance.*
 
-Thoughtful people, the readers of this kind of booklet most of all, run their own version of this trap. _Let me figure out why I am feeling this_ becomes the more sophisticated way of saying _let me not say what I am feeling._ The analysis works as a way to stay in the head and out of the body, out of the room, out of the request. Therapy and NVC and IFS and somatics and astrology and your friend's podcast all come pre-installed with permission to keep excavating instead of speaking. The excavation turns into the new performance.
+Thoughtful people run their own version of this trap. _Let me figure out why I am feeling this_ becomes the more sophisticated way of saying _let me not say what I am feeling._ The analysis works as a way to stay in the head and out of the body, out of the room, out of the request. Therapy and NVC and IFS and somatics and astrology and your friend's podcast all come pre-installed with permission to keep excavating instead of speaking. The excavation turns into the new performance.
 
 The check is small. _Could I just say the feeling and the need now, here, to this person, and let the conversation happen from there?_ If yes, do that. The story can still be there afterward — it just doesn't have to be the first thing through the door.
 

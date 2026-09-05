@@ -464,8 +464,7 @@ export default function Home() {
               <p style={{ marginTop: "1.2rem" }}>
                 <em>I feel attacked. I feel ignored. I feel manipulated. I feel dismissed. I feel like you're not
                 even trying.</em> None of those are feelings. They're hypotheses about another person, smuggled
-                across the border under a feeling's passport. Look at the sentences. Where is your body in any
-                of them? It isn't. The other person is the entire sentence.
+                across the border under a feeling's passport. Where is your body in any of them? It isn't. The other person is the entire sentence.
               </p>
               <p style={{ marginTop: "1.2rem" }}>
                 A real feeling lives in the body. Tight chest. Hot face. The cold thing low in the gut. The
@@ -475,14 +474,14 @@ export default function Home() {
               <p style={{ marginTop: "1.2rem" }}>
                 The pseudo-feeling — <em>attacked, ignored, dismissed, abandoned, used, disrespected, manipulated,
                 betrayed</em> — carries a charge sheet. It invites the other person to defend rather than meet you.
-                And here is the part that smarts: you reach for these constructions hardest in exactly the moments
+                You reach for these constructions hardest in exactly the moments
                 when something more vulnerable is going on underneath.
               </p>
               <p style={{ marginTop: "1.2rem" }}>
                 The charge gets to the mouth before the actual feeling does, because it's shorter and easier to say.
               </p>
               <p style={{ marginTop: "1.2rem" }}>
-                This is normal. People who've been practicing for thirty years still do it. The difference is they
+                People who've been practicing for thirty years still do it. The difference is they
                 tend to catch it faster, sometimes before the words are out.
               </p>
               <p style={{ marginTop: "1.2rem" }}>
@@ -493,10 +492,6 @@ export default function Home() {
 
           <FadeIn delay={100}>
             <div style={{ marginTop: "2.5rem" }}>
-              <p style={{ fontSize: "0.75rem", color: "var(--faded)", marginBottom: "0.75rem", fontStyle: "italic" }}>
-                Each row reads like a translation. Left column: the verdict you'd say out loud. Middle and right: what's
-                actually happening in you, and what's hungry underneath.
-              </p>
               <table className="pf-table">
                 <thead>
                   <tr>
@@ -564,7 +559,7 @@ export default function Home() {
                 loud.
               </p>
               <p style={{ marginTop: "1.2rem" }}>
-                Now look at that second sentence again. <em>I am longing to feel like I matter to you.</em>{" "}
+                 <em>I am longing to feel like I matter to you.</em>{" "}
                 "Feel like I matter to you" is doing the same trick "feel attacked"
                 was doing, one level deeper — naming a story about what the other person is or isn't doing, in
                 language that sounds like a feeling. The body still isn't quite in it.
@@ -637,7 +632,7 @@ export default function Home() {
               </tbody>
             </table>
             <p style={{ fontSize: "0.8rem", color: "var(--faded)", fontStyle: "italic", marginTop: "0.5rem" }}>
-              Go too long without one and the rest of your life starts behaving strangely.
+              
             </p>
           </FadeIn>
 
@@ -677,8 +672,8 @@ export default function Home() {
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               There's a coarser cut underneath all of this. Not what the anger is made of — what it's for.
-              Neither of the two that follow is a moral category — they're different animals asking for different
-              things from the practice.
+
+
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               Some anger is a tantrum. The wall-punching volatility of an adult who can't tolerate the word no,
@@ -703,7 +698,7 @@ export default function Home() {
               being weaponized against the part of you trying to keep you alive.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              What this anger needs is to be heard before it has to take the wheel at volume eleven. Trying to
+              What this anger needs is to be heard before it has to take the wheel. Trying to
               exile it doesn't work, and the body won't let you for long. When the protective part trusts that
               you will listen and put its snarls into words — <em>I need the harm to stop. I need to get out.
               I need my nervous system to stop being used as a trash compactor for other people's unhealed
@@ -717,7 +712,7 @@ export default function Home() {
               inside because they are different. A lot of the work, quietly, is just slowing down enough to notice which one is in the room with you tonight.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              Here is a sentence you are allowed to say out loud: <em>I don't know what I feel.</em>
+              <em>I don't know what I feel.</em>
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               Saying it is itself accurate. When the honest answer is <em>I am numb</em>, or <em>I am underwater</em>,
@@ -885,8 +880,7 @@ export default function Home() {
               <em>Fine</em> keeps you stuck in a room with no exits, politely.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              A request doesn't guarantee a yes. That's exactly why it's a request and not a demand. You're
-              handing another person real choice. For people who spent years swallowing their needs, the asking
+              For people who spent years swallowing their needs, the asking
               is the bigger risk — bigger than the managed performance of not-wanting it in the first place. It's
               also the version where anything new can happen.
             </p>
@@ -927,7 +921,7 @@ export default function Home() {
               you are wrong</em> — but now with a nonviolent communication practice behind it.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              Notice what has not been established: that the person doing the chasing is calm. They're
+              What has not been established: that the person doing the chasing is calm. They're
               not calm. They're screaming. They're in pursuit. <em>Calm</em> in this formula is not a description
               of an emotional state; it's a badge handed to whoever invokes NVC grammar, regardless of what their nervous system is doing. You don't have to be regulated to claim the calm position. You
               only have to be using the right vocabulary while the other person is using the wrong one.
@@ -1100,8 +1094,7 @@ export default function Home() {
             </p>
             <div>
               <p style={{ marginTop: "1rem" }}>
-                Thoughtful people, the readers of this kind of booklet most of all, run their own version of this
-                trap. <em>Let me figure out why I am feeling this</em> becomes the more sophisticated way of saying
+                Thoughtful people run their own version of this trap. <em>Let me figure out why I am feeling this</em> becomes the more sophisticated way of saying
                 <em> let me not say what I am feeling.</em> The analysis works as a way to stay in the head and out
                 of the body, out of the room, out of the request. Therapy and NVC and{" "}
                 <Annotation links={A.ifs}>IFS</Annotation> and somatics and astrology and your friend's podcast
@@ -1329,8 +1322,7 @@ export default function Home() {
               what happens when the technique is in place without the body underneath it.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              <strong>Asymmetric use.</strong> You don't need the other person to be doing NVC for you to listen
-              with it. The practice doesn't require their cooperation.
+              <strong>Asymmetric use.</strong> You don't need the other person to be doing NVC for you to listen with it.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               Your stepfather, in full sympathetic activation, telling you for the seventh year running that your
@@ -1344,7 +1336,7 @@ export default function Home() {
               trap. The asymmetric move is internal — what you're doing inside yourself while he is talking.
               Refusing to get recruited. Keeping your own interior alive while his runs hot. Not escalating, not collapsing into the performance of agreement. That's not passivity — that's a
               specific choice about what to do with your nervous system in a room where nobody asked for your
-              cooperation. And it does, weirdly, change the room. Sometimes.
+              cooperation. And it does change the room. Sometimes.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               You can do this with people who don't deserve it by their behavior, or whose worldview you find repugnant. Whether to spend yourself this way
@@ -1432,7 +1424,7 @@ export default function Home() {
             <div style={{ marginTop: "2rem" }}>
               <p>
                 What NVC is doing, when it's doing the thing, sits closer to magic than to communication training.
-                Magic in the older operative sense — working magic, not woo magic. What{" "}
+                Magic in the older operative sense — working magic. What{" "}
                 <Annotation links={A.moore}>Alan Moore</Annotation> is doing when he points out that{" "}
                 <em>to cast a spell is simply to spell, to manipulate words, to change people's consciousness,
                 and a grimoire is just a grammar.</em> What{" "}
@@ -1444,11 +1436,6 @@ export default function Home() {
                 form. Some sentences don't describe the world; they enact something in it. They marry. They
                 convict. They bless. They curse. <em>I now pronounce you</em> is not a description of the event.
                 It is the event happening.
-              </p>
-              <p style={{ marginTop: "1.2rem" }}>
-                (If the word <em>magic</em> makes you flinch — fair enough. Substitute <em>performative speech
-                act</em> and the passage works the same way. The grammar analysis below doesn't require the
-                metaphor.)
               </p>
               <p style={{ marginTop: "1.2rem" }}>
                 The pull toward the is-of-identity is mostly that fixing someone in place — even as an enemy —
@@ -1509,7 +1496,7 @@ export default function Home() {
               Even the sentence you don't say does construction work.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              If that sounds like a strong claim, it is. It's also the claim Marshall Rosenberg himself was
+              It's the claim Marshall Rosenberg himself was
               making, and he was making it more sharply than his reputation would suggest.
             </p>
           </FadeIn>
@@ -1581,10 +1568,7 @@ export default function Home() {
               across the table when you're standing in any of that territory. NVC supplies the sentence.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              For the reader arriving with no other tradition in hand — just a skeptical mind and a body that's
-              been through some things — the hinge can be enough. The grammar is substantive enough on its own
-              to do real work, even if NVC ends up being the only thing in your toolkit. If you do come across
-              the other practices later, this connects to them.
+              
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               It's one tool among several. The people who become insufferable with it are usually the ones who have decided it is the only tool they own. The four-step gives way, eventually, to
@@ -1596,9 +1580,6 @@ export default function Home() {
             <div className="dingmark">∗</div>
             <p>
               <strong>A note on practice and time.</strong>
-            </p>
-            <p style={{ marginTop: "1rem" }}>
-              NVC at first sounds stilted. <em>I'm feeling X and I'm needing Y.</em> Yes. Yes it does.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               The scaffolding falls away. People who've been doing this for a long time don't, in conversation,

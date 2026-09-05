@@ -3,9 +3,9 @@
 
 #section-heading("VI", "Philosophy")
 
-What NVC is doing, when it's doing the thing, sits closer to magic than to communication training. _Magic_ in the older operative sense — working magic, not woo magic. What Alan Moore is doing when he points out that _to cast a spell is simply to spell, to manipulate words, to change people's consciousness, and a grimoire is just a grammar._ What D. David Bourland Jr. and E.W. Kellogg III were diagnosing when they called the verb _to be_ a _deity mode of speech_ — a verb that, in their phrase, lets _even the most ignorant transform their opinions magically into god-like pronouncements on the nature of things._ Robert Anton Wilson popularized the line later in coarser form. Some sentences don't describe the world; they enact something in it. They marry. They convict. They bless. They curse. _I now pronounce you_ is not a description of the event. It is the event happening.
+What NVC is doing, when it's doing the thing, sits closer to magic than to communication training. _Magic_ in the older operative sense — working magic. What Alan Moore is doing when he points out that _to cast a spell is simply to spell, to manipulate words, to change people's consciousness, and a grimoire is just a grammar._ What D. David Bourland Jr. and E.W. Kellogg III were diagnosing when they called the verb _to be_ a _deity mode of speech_ — a verb that, in their phrase, lets _even the most ignorant transform their opinions magically into god-like pronouncements on the nature of things._ Robert Anton Wilson popularized the line later in coarser form. Some sentences don't describe the world; they enact something in it. They marry. They convict. They bless. They curse. _I now pronounce you_ is not a description of the event. It is the event happening.
 
-(If the word _magic_ makes you flinch — fair enough. Substitute _performative speech act_ and the passage works the same way. The grammar analysis below doesn't require the metaphor.)
+
 
 The pull toward the is-of-identity is mostly that fixing someone in place — even as an enemy — takes less ongoing work than tracking who they're actually being from minute to minute. The cheaper version is the one the body keeps reaching for.
 
@@ -27,7 +27,7 @@ That's the working magic. It's structurally adjacent to the move Bourland later 
 
 The reason this matters is that the language isn't just describing the speaker's interior. It's changing it. Saying _you are selfish_ leaves you in a particular state: prosecutorial, certain, slightly armored, ready to fight. Saying _I am hurt and I am longing for partnership_ leaves you somewhere else: vulnerable, located in the body, no longer at war. Even the sentence you don't say does construction work.
 
-If that sounds like a strong claim, it is. It's also the claim Marshall Rosenberg himself was making, and he was making it more sharply than his reputation would suggest.
+It's the claim Marshall Rosenberg himself was making, and he was making it more sharply than his reputation would suggest.
 
 From the second chapter of _Nonviolent Communication: A Language of Life_:
 
@@ -47,7 +47,7 @@ It's also why the IFS people and the somatic trauma people have all, independent
 
 Treat NVC less as a tradition of its own and more as a passage between rooms — between IFS and codependence recovery, between somatic trauma work and anarchist mediation, between Korzybski's general semantics and the dharma traditions. Most of its actual value, lived inside, is in this translator role. The bigger lineages give you the territory — parts and exiles in IFS, activation and shutdown in somatics, restorative process in anarchist mediation — without necessarily giving you the actual sentence to say to the person across the table when you're standing in any of that territory. NVC supplies the sentence.
 
-For the reader arriving with no other tradition in hand — just a skeptical mind and a body that's been through some things — the hinge can be enough. The grammar is substantive enough on its own to do real work, even if NVC ends up being the only thing in your toolkit. If you do come across the other practices later, this connects to them.
+
 
 It's one tool among several. The people who become insufferable with it are usually the ones who have decided it is the only tool they own. The four-step gives way, eventually, to something closer to fluid speech — but only because by then you're pulling from somatic work, from grief, from the parts of you that aren't on speaking terms with the parts that learned NVC at the workshop. It doesn't replace boundaries, doesn't replace trauma therapy, doesn't replace the radical move of walking away from someone who is actively harming you. Use it where it works.
 
@@ -55,7 +55,7 @@ It's one tool among several. The people who become insufferable with it are usua
 
 *A note on practice and time.*
 
-NVC at first sounds stilted. _I'm feeling X and I'm needing Y._ Yes. Yes it does.
+
 
 The scaffolding falls away. People who've been doing this for a long time don't, in conversation, sound like they're using NVC. They sound like themselves — more so, if anything, because the to-be verbs and the moralistic judgments and the demands disguised as requests have been quietly evicted from their sentences over time. They don't require their feelings to be agreed with. They don't require their stories to be the official record. They don't press their version of you onto you. They're, in a small and durable way, more sovereign in conversation than most people are. And so are the people they're talking to, because the form of speech offers that sovereignty as a side-effect, whether or not the other person ever picks up the practice themselves.
 

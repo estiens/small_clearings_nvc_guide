@@ -9,13 +9,13 @@ _I feel like you don't care._
 
 Most of us live inside this trap.
 
-_I feel attacked. I feel ignored. I feel manipulated. I feel dismissed. I feel like you're not even trying._ None of those are feelings. They're hypotheses about another person, smuggled across the border under a feeling's passport. Look at the sentences. Where is your body in any of them? It isn't. The other person is the entire sentence.
+_I feel attacked. I feel ignored. I feel manipulated. I feel dismissed. I feel like you're not even trying._ None of those are feelings. They're hypotheses about another person, smuggled across the border under a feeling's passport. Where is your body in any of them? It isn't. The other person is the entire sentence.
 
 A real feeling lives in the body. Tight chest. Hot face. The cold thing low in the gut. The shoulder creeping up toward your ear. Sad. Scared. Tired. Lit up. Restless. Tender. Furious. Numb. These are yours. They aren't claims about anyone else, so they can't be argued with.
 
-The pseudo-feeling — _attacked, ignored, dismissed, abandoned, used, disrespected, manipulated, betrayed_ — carries a charge sheet. It invites the other person to defend rather than meet you. And here is the part that smarts: you reach for these constructions hardest in exactly the moments when something more vulnerable is going on underneath. The charge gets to the mouth before the actual feeling does, because it's shorter and easier to say.
+The pseudo-feeling — _attacked, ignored, dismissed, abandoned, used, disrespected, manipulated, betrayed_ — carries a charge sheet. It invites the other person to defend rather than meet you. You reach for these constructions hardest in exactly the moments when something more vulnerable is going on underneath. The charge gets to the mouth before the actual feeling does, because it's shorter and easier to say.
 
-This is normal. People who've been practicing for thirty years still do it. The difference is they tend to catch it faster, sometimes before the words are out.
+People who've been practicing for thirty years still do it. The difference is they tend to catch it faster, sometimes before the words are out.
 
 The charges keep coming anyway, delivering a finding about someone else when what the body needed was a report from itself. Run the translation before you open your mouth.
 
@@ -23,8 +23,6 @@ The charges keep coming anyway, delivering a finding about someone else when wha
 
 #pagebreak(weak: false)
 #v(0.5em)
-
-#callout[Each row reads like a translation. Left column: the verdict you'd say out loud. Middle and right: what's actually happening in you, and what's hungry underneath.]
 
 #v(0.5em)
 
@@ -70,7 +68,7 @@ Compare _I feel like you don't care_ to _I am hurt, and I am longing to feel lik
 
 The second sentence is harder to say, and harder to defend against. You aren't delivering a verdict for them to answer; you're closer to reporting. The sentence also does something to the speaker — quietly, in the body, before anyone has replied. The body that delivers a finding about someone's character sits in a different state than the body that names its own hurt out loud.
 
-Now look at that second sentence again. _I am longing to feel like I matter to you._ _Feel like I matter to you_ is doing the same trick _feel attacked_ was doing one level deeper — naming a story about what the other person is or isn't doing, in language that sounds like a feeling. The body still isn't quite in it.
+ _I am longing to feel like I matter to you._ _Feel like I matter to you_ is doing the same trick _feel attacked_ was doing one level deeper — naming a story about what the other person is or isn't doing, in language that sounds like a feeling. The body still isn't quite in it.
 
 The form gets you closer in one pass. It doesn't get you all the way. What it does is hand the other person something they can meet rather than something they have to defend against. That opens the next move.
 
@@ -105,7 +103,7 @@ The need is the _why_ beneath the feeling. You feel hollow because something is 
   [INTEGRATION], [to grieve, to process, to make sense of loss],
 )
 
-#pullquote[Go too long without one and the rest of your life starts behaving strangely.]
+#pullquote[]
 
 #divider
 
@@ -121,7 +119,9 @@ Sometimes the anger underneath is fear — of losing the connection, or that tur
 
 And sometimes none of that. Sometimes the harm detector is just doing the job it was built for, and the wrong move is talking yourself out of it before you've heard it through.
 
-There's a coarser cut underneath all of this. Not what the anger is made of — what it's for. Neither of the two that follow is a moral category — they're different animals asking for different things from the practice.
+There's a coarser cut underneath all of this. Not what the anger is made of — what it's for.
+
+
 
 Some anger is a tantrum. The wall-punching volatility of an adult who can't tolerate the word _no_, taking all the oxygen in the room, exhausting, repetitive, fundamentally an attempt to control the environment by terrifying it. Most of us have run this at least once. Many of us grew up with someone who ran it most days.
 
@@ -131,13 +131,13 @@ This kind can feel apocalyptic. It can sound like a complete inventory of every 
 
 Using NVC to translate this kind of rage away while you are actively being harmed is the practice being weaponized against the part of you trying to keep you alive.
 
-What this anger needs is to be heard before it has to take the wheel at volume eleven. Trying to exile it doesn't work, and the body won't let you for long. When the protective part trusts that you will listen and put its snarls into words — _I need the harm to stop. I need to get out. I need my nervous system to stop being used as a trash compactor for other people's unhealed parts_ — it doesn't have to drive every conversation.
+What this anger needs is to be heard before it has to take the wheel. Trying to exile it doesn't work, and the body won't let you for long. When the protective part trusts that you will listen and put its snarls into words — _I need the harm to stop. I need to get out. I need my nervous system to stop being used as a trash compactor for other people's unhealed parts_ — it doesn't have to drive every conversation.
 
 #fleuron-break
 
 The shapes vary: fear of being seen and rejected, fear of one's own anger in households where anger had a body count, fear of becoming the parent, fear that is the body remembering something the mind has agreed to forget. They feel different from the inside because they are different. A lot of the work, quietly, is just slowing down enough to notice which one is in the room with you tonight.
 
-Here is a sentence you are allowed to say out loud: _I don't know what I feel._
+_I don't know what I feel._
 
 Saying it is itself accurate. When the honest answer is _I am numb_, or _I am underwater_, or _there is something but I cannot find it_, that is a feeling — sometimes called freeze, sometimes called dorsal-vagal shutdown, depending on whose lineage you read. The body has gone quiet to keep you safe.
 
