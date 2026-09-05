@@ -93,7 +93,7 @@ NVC assumes a baseline: both bodies in the room have enough safety in this momen
 
 The harder case is when the asymmetry is structural, not momentary. Your boss calling you out in front of your team. A cop asking questions. A parent whose approval still shapes you at forty. These conversations have something in common: you cannot make a request you cannot afford to have refused. NVC isn't pretending otherwise. What it offers in those rooms isn't equal footing you don't have. It's a way of staying located inside yourself while the room runs on someone else's rules — keeping an accurate accounting of what happened and what you need without it detonating before you've chosen the moment. Sometimes that moment comes later, in a different room. Sometimes it means leaving. What the practice does is keep the information alive until you're in a position to use it. The anger is still real. The need is still real. The practice just keeps them from eating you before you've had a chance to act.
 
-What Rosenberg actually wrote is that violence is the tragic expression of an unmet need. The person doing the chasing is unmet somewhere. Also true. The person being chased is also unmet, also scared, also possibly in danger — and their anger isn't a communication failure. It's accurate information about what needs to happen next.
+Rosenberg described judgment, criticism and violence alike as tragic expressions of unmet needs. The person doing the chasing is unmet somewhere. Also true. The person being chased is also unmet, also scared, also possibly in danger — and their anger isn't a communication failure. It's accurate information about what needs to happen next.
 
 Sometimes that information sounds like: _I am leaving now. This conversation is over._
 

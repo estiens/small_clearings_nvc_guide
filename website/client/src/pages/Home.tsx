@@ -372,7 +372,7 @@ export default function Home() {
               <p style={{ fontSize: "0.75rem", color: "var(--faded)", fontFamily: "IBM Plex Mono, monospace", lineHeight: 1.7 }}>
                 This work is licensed under a Creative Commons Attribution 4.0 International license (CC BY 4.0).
                 You are free to share, copy, redistribute, adapt, remix, transform, and build upon this material
-                — for any purpose, including commercially — as long as you give appropriate credit to the author, Eric Stiens, and indicate if changes were made.
+                — for any purpose, including commercially — as long as you give appropriate credit to the author, Eric Stiens, and indicate if changes were made. This covers the original text. Quoted passages and other third-party material remain under their own copyright.
               </p>
               <p style={{ fontSize: "0.7rem", color: "var(--turmeric)", marginTop: "0.5rem", fontFamily: "IBM Plex Mono, monospace" }}>
                 creativecommons.org/licenses/by/4.0
@@ -655,11 +655,12 @@ export default function Home() {
               acknowledged.</em>
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              <Annotation links={A.rosenberg}>Rosenberg</Annotation> calls anger a thinking event — the body's
+              <Annotation links={A.rosenberg}>Rosenberg</Annotation> treats anger as largely produced by the
+              judgments you're making — call it a thinking event, the body's
               response to a story you are telling about wrongness. Useful framing for some kinds of anger. Not
               the whole picture. Sometimes the anger is not downstream of a story; the alarm is going off because
               the alarm is what the situation requires.{" "}
-              <Annotation links={A.anger}>Anger gives accurate information most of the time.</Annotation>{" "}
+              <Annotation links={A.anger}>Anger carries real information.</Annotation>{" "}
               It just usually needs translation before the people in the room can hear what it's actually saying.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
@@ -730,9 +731,9 @@ export default function Home() {
               you want it to do; what helps is the body finding its way back into the rest of you. Slow breath,
               feet on the floor, leave the room, eat something, anything that lets the feeling-finding apparatus
               turn back on.{" "}
-              <Annotation links={A.kathleen}>Kathleen Macferran</Annotation>, one of the trauma-aware NVC trainers,
-              puts it cleanly: <em>you cannot move the conversation faster than the ability of everyone's nervous
-              system to digest, assimilate, or integrate the conversation.</em> You cannot drag a frozen body into
+              The <Annotation links={A.kathleen}>trauma-aware trainers</Annotation> have a rule of thumb for this:
+              a conversation can't move faster than the slowest nervous system in it can process what's being
+              said. You cannot drag a frozen body into
               a four-step. The four-step needs the body to believe it's safe before the words can do anything useful.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
@@ -978,7 +979,7 @@ export default function Home() {
               the practice does is keep the information alive until you're in a position to use it.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              What Rosenberg actually wrote is that violence is the tragic expression of an unmet need. The person
+              Rosenberg described judgment, criticism and violence alike as tragic expressions of unmet needs. The person
               doing the chasing is unmet somewhere. Also true. The person being chased is also unmet, also scared,
               also possibly in danger — and their anger isn't a communication failure. It's accurate information
               about what needs to happen next.
@@ -1297,9 +1298,9 @@ export default function Home() {
               when you think you know, even when you absolutely do, the asking is how you tell them the feeling is welcome, and that you're staying for it.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              <Annotation links={A.sarahPeyton}>Sarah Peyton</Annotation> has been making this point for years
-              in trauma-informed NVC training: <em>warm misreading does more for the body than the right word
-              delivered without warmth.</em> The body responds to the warmth aimed at the rough vicinity of the
+              <Annotation links={A.sarahPeyton}>Sarah Peyton</Annotation>'s work turns on this: warmth and
+              resonance do more than precision. A wrong guess offered warmly does more for the body than the
+              right word delivered without it. The body responds to the warmth aimed at the rough vicinity of the
               feeling. It doesn't respond to a precise word with cool eyes.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
@@ -1361,24 +1362,26 @@ export default function Home() {
             </p>
             <p style={{ marginTop: "1rem" }}>
               Most NVC pedagogy assumes the speaker can locate a feeling. Trauma-informed NVC has decent material
-              for someone in sympathetic activation; it has less for someone in{" "}
-              <Annotation links={A.polyvagal}>dorsal-vagal shutdown</Annotation> — the friend who has gone numb,
-              or underwater, or who is functionally underneath the conversation.
+              for someone in sympathetic activation; it has less for the friend who has gone numb,
+              or underwater, or who is functionally underneath the conversation. Shutdown, freeze, collapse,{" "}
+              <Annotation links={A.polyvagal}>dissociation</Annotation> — the names come from different
+              frameworks, and the frameworks don't agree with each other.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               When this is what's in the room, words are the wrong target. Be present, without demand. Don't try
               to draw out a feeling you can then empathically reflect. What that looks like varies: sitting with
               them, making tea, taking a walk without talking. Whatever gives the body in the room something to
               do other than answer a question.{" "}
-              <Annotation links={A.resmaa}>Resmaa Menakem</Annotation> and the somatic trauma writers will tell
-              you, in stronger language than this booklet has space for, that words applied to a body that hasn't
-              yet decided it is safe can retraumatize.
+              The <Annotation links={A.resmaa}>somatic trauma writers</Annotation> will tell
+              you, in stronger language than this booklet has space for, that pressing for words before a body
+              feels safe can do real damage.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              Recognition first: shutdown is not the same as quiet. A regulated quiet has eye contact,
-              present-time tracking, the small movements of a face still receiving the room. Shutdown looks
-              blanker — eyes that have gone slightly past you, breathing slowed below what the conversation
-              calls for, a body sitting too still. <em>I'm fine</em> in the wrong key.
+              You may not be able to tell, and you should be careful about thinking you can. Eye contact,
+              stillness, a slowed breath — people vary enormously, and plenty of bodies are quiet for reasons
+              that have nothing to do with distress. What you sometimes catch is a difference in key:{" "}
+              <em>I'm fine</em> in the wrong one. If you think you're hearing it, don't announce the diagnosis.
+              Lower the demand and ask what would help.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               What you do then is not what your urge says. The urge says: ask another question, redirect, make
@@ -1389,10 +1392,9 @@ export default function Home() {
               offer. Sometimes the visit is that. They go home a little safer than they came in. Enough.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              Trauma-informed NVC, by now, is its own sub-tradition — with its own teachers and its own corrections
-              to the original packaging.{" "}
-              <Annotation links={A.sarahPeyton}>Sarah Peyton</Annotation>'s work on the Resonating Self-Witness
-              and the brain's response to warm misreading.{" "}
+              Trauma-informed NVC, by now, is a loose field of its own — its own teachers, its own corrections to the original packaging, no single doctrine.{" "}
+              <Annotation links={A.sarahPeyton}>Sarah Peyton</Annotation>'s work on the Resonating Self-Witness,
+              and on what warmth does that accuracy can't.{" "}
               <Annotation links={A.kathleen}>Kathleen Macferran</Annotation> on the load-bearing constraint that
               a conversation moves at the pace of nervous-system digestion, not the pace of the most articulate
               person in the room.{" "}
@@ -1486,7 +1488,7 @@ export default function Home() {
             </div>
             <div className="dingmark">∗</div>
             <p>
-              That's the working magic. It's structurally adjacent to the move Bourland later coded as{" "}
+              That's the working magic. It's structurally adjacent to the move Bourland later formulated as{" "}
               <Annotation links={A.eprime}>E-Prime</Annotation> — English written without{" "}
               <em>is, are, was, were, be, been, being</em> at all, on the theory that purging the verb forces
               the speaker to mark which claims are observation and which are inference.{" "}
@@ -1495,18 +1497,16 @@ export default function Home() {
               to nation-state war. His version was <em>the map is not the territory</em> — the label is not the
               thing, the story is not the person. Korzybski also named what happens in the gap before language
               closes around an experience — the <em>neurological delay</em> — and treated cultivating that
-              pre-verbal awareness as the central aim of his training. NVC's pause is the same gap, arrived at
-              from the other direction.{" "}
-              <Annotation links={A.rosenberg}>Marshall Rosenberg</Annotation> probably didn't read Korzybski
-              directly, and the independence makes the convergence more interesting — Rosenberg arrived at the
+              pre-verbal awareness as the central aim of his training. NVC's pause looks like the same gap, arrived at from the other direction.{" "}
+              I haven't found a documentary link between them.{" "}
+              <Annotation links={A.rosenberg}>Rosenberg</Annotation> arrived at the
               small, lived version through clinical work, civil-rights organizing, and the practice of mediating
-              actual fights between actual people. Someone, eventually, should write the comparative essay.
+              actual fights between actual people. The convergence is mine to notice, not his to claim. Someone, eventually, should write the comparative essay.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               The reason this matters is that the language isn't just describing the speaker's interior. It's
-              changing it. Saying <em>you are selfish</em> installs a particular state in your nervous system:
-              prosecutorial, certain, slightly armored, ready to fight. Saying <em>I am hurt and I am longing
-              for partnership</em> installs a different state: vulnerable, located in the body, no longer at war.
+              changing it. Saying <em>you are selfish</em> leaves you in a particular state: prosecutorial, certain, slightly armored, ready to fight. Saying <em>I am hurt and I am longing
+              for partnership</em> leaves you somewhere else: vulnerable, located in the body, no longer at war.
               Even the sentence you don't say does construction work.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
@@ -1543,15 +1543,18 @@ export default function Home() {
             <p style={{ marginTop: "1.2rem" }}>
               This is why NVC sits next to the anarchist mediation lineages, and why those lineages have been
               doing some of the most interesting NVC work in the world.{" "}
-              <Annotation links={A.dominicBarter}>Dominic Barter's Restorative Circles</Annotation>, developed
-              in the favelas of Rio, are NVC-rooted and structurally non-state.{" "}
+              <Annotation links={A.dominicBarter}>Dominic Barter's Restorative Circles</Annotation> grew from
+              community-owned work with young people in Rio's favelas, built to belong to the community rather
+              than the state — though later versions drifted as institutions picked them up.{" "}
               <Annotation links={A.miki}>Miki Kashtan</Annotation>'s consensus work runs on lines prefigurative
               organizers would recognize on sight.{" "}
-              <Annotation links={A.roxy}>Roxy Manning</Annotation>,{" "}
-              <Annotation links={A.edmundoNorte}>Edmundo Norte</Annotation>, and <Annotation links={A.meenadchi}>Meenadchi</Annotation> have spent years pointing
-              out that NVC's standard packaging often re-installs the dominator culture it was meant to refuse —
-              and that the practice has to be retooled to do its actual work in bodies it wasn't originally
-              designed for. None of these are fringe; they're the part of NVC the workshop pamphlets tend to
+              <Annotation links={A.roxy}>Roxy Manning</Annotation> works the practice toward antiracist and
+              systemic ground. <Annotation links={A.edmundoNorte}>Edmundo Norte</Annotation> is explicit about
+              decolonizing it and finding culturally congruent forms.{" "}
+              <Annotation links={A.meenadchi}>Meenadchi</Annotation> rebuilds it through somatic,
+              trauma-informed exercise. They are not one school and they don't agree about everything, but each
+              has spent years on the same problem: the standard packaging re-installs the dominator culture it
+              was meant to refuse. None of these are fringe; they're the part of NVC the workshop pamphlets tend to
               soften.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
@@ -1807,10 +1810,10 @@ export default function Home() {
           <FadeIn delay={150}>
             <div className="callout callout--margin" style={{ marginTop: "2rem" }}>
               <p>
-                <strong>A note.</strong> This is the standard CNVC inventory, and it has been critiqued — most
-                forcefully by{" "}
-                <Annotation links={A.roxy}>Roxy Manning</Annotation> and the liberatory NVC lineages — for what
-                it leaves out. Justice. Accountability. Fairness. Reparations. Solidarity. Collective power. The
+                <strong>A note.</strong> This is the standard CNVC inventory, and it has been critiqued — by{" "}
+                <Annotation links={A.roxy}>Roxy Manning</Annotation>, by{" "}
+                <Annotation links={A.meenadchi}>Meenadchi</Annotation>, by people doing this work in movement
+                spaces — for what it leaves out. These are the additions this booklet would make. Justice. Accountability. Fairness. Reparations. Solidarity. Collective power. The
                 need for harm to be named and stopped, not metabolized into someone else's growth process. If you
                 are reading this in a body that has been on the wrong end of structural violence, the standard
                 list can pull toward depoliticized humanism in a way the prose of this booklet has tried to refuse.

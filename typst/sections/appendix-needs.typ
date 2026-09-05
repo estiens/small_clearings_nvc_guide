@@ -45,5 +45,5 @@
 #v(1em)
 
 #appendix-intro[
-  A note. This is the standard CNVC inventory, and it has been critiqued — most forcefully by Roxy Manning and the liberatory NVC lineages — for what it leaves out. Justice. Accountability. Fairness. Reparations. Solidarity. Collective power. The need for harm to be named and stopped, not metabolized into someone else's growth process. If you are reading this in a body that has been on the wrong end of structural violence, the standard list can pull toward depoliticized humanism in a way the prose of this booklet has tried to refuse. Add what's missing. The list is a starting point, not a creed.
+  A note. This is the standard CNVC inventory, and it has been critiqued — by Roxy Manning, by Meenadchi, by people doing this work in movement spaces — for what it leaves out. These are the additions this booklet would make. Justice. Accountability. Fairness. Reparations. Solidarity. Collective power. The need for harm to be named and stopped, not metabolized into someone else's growth process. If you are reading this in a body that has been on the wrong end of structural violence, the standard list can pull toward depoliticized humanism in a way the prose of this booklet has tried to refuse. Add what's missing. The list is a starting point, not a creed.
 ]
