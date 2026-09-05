@@ -47,7 +47,7 @@ The charges keep coming anyway, delivering a finding about someone else when wha
   [Controlled], [furious, closed, restless], [autonomy, sovereignty, trust],
   [Judged], [ashamed, defensive, small], [acceptance, safety, to be seen],
   [Threatened], [scared, braced, tense], [safety, protection, sovereignty],
-  [Taken for granted], [resentful, invisible, tired], [acknowledgment, reciprocity, mattering],
+  [Taken for granted], [resentful, tired, hollow], [acknowledgment, reciprocity, mattering],
   [Violated], [disgusted, scared, raw], [respect, safety, bodily sovereignty],
   [Blamed], [defensive, tight, small], [fairness, understanding, to be seen],
   [Deceived], [furious, sick, disoriented], [honesty, trust, clarity],

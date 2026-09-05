@@ -15,7 +15,7 @@ If you came in distrustful of communication training — earned in workshops, HR
 
 #divider
 
-For the readers who recognized themselves in the codependent version of the trap — the over-listener, the swallower of needs in the room, the seminar-trained adult who has been given a beautiful new vocabulary in which to keep not-wanting things — the work is probably less in the listening and more in the asking. Give yourself permission to make demands the practice would technically prefer you frame as requests. Sometimes the request can wait. The asking cannot.
+For the readers who recognized themselves in the codependent version of the trap — the over-listener, the swallower of needs in the room, the seminar-trained adult who has been given a beautiful new vocabulary in which to keep not-wanting things — the work is probably less in the listening and more in the asking. You do not need permission. You need to stop dressing your limits and your decisions up as requests, and then waiting to be granted them. A boundary isn't a favour you're asking for. Sometimes the request can wait. The asking cannot.
 
 The point is connection. Not compliance. Not the right sentences. Not getting your partner to come around. Sometimes the fight just loses its grip in the middle — because you've noticed the person across from you isn't something for you to render permanent. They are a whole person. So are you. The courtroom you'd been running doesn't have a case anymore.
 

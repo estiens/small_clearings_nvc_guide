@@ -519,7 +519,7 @@ export default function Home() {
                     ["Controlled", "furious, closed, restless", "autonomy, sovereignty, trust"],
                     ["Judged", "ashamed, defensive, small", "acceptance, safety, to be seen"],
                     ["Threatened", "scared, braced, tense", "safety, protection, sovereignty"],
-                    ["Taken for granted", "resentful, invisible, tired", "acknowledgment, reciprocity, mattering"],
+                    ["Taken for granted", "resentful, tired, hollow", "acknowledgment, reciprocity, mattering"],
                     ["Violated", "disgusted, scared, raw", "respect, safety, bodily sovereignty"],
                     ["Blamed", "defensive, tight, small", "fairness, understanding, to be seen"],
                     ["Deceived", "furious, sick, disoriented", "honesty, trust, clarity"],
@@ -818,6 +818,22 @@ export default function Home() {
               </p>
             </div>
             <p style={{ marginTop: "1.2rem" }}>
+              Which means there are four shapes this can take, and most of the damage comes from mistaking
+              one for another. A <strong>request</strong> invites an answer you don't control:{" "}
+              <em>would you be willing to pick a date next month.</em> A <strong>boundary</strong> states your
+              own limit and what you'll do about it: <em>if the yelling keeps up, I'm leaving the room.</em> A{" "}
+              <strong>statement of intent</strong> announces a decision you aren't putting up for a vote:{" "}
+              <em>I'm done for tonight.</em> A <strong>demand</strong> punishes the no, however politely it's
+              phrased. The line between that and a boundary isn't whether the no costs them anything — it's
+              whether you're protecting yourself or making them pay.
+            </p>
+            <p style={{ marginTop: "1.2rem" }}>
+              Only the first one needs their yes. The other three are yours. Most of the trouble in this
+              section comes from people disguising the middle two as the first — asking permission for a
+              limit, floating a decision as a question — and then feeling betrayed when the answer comes
+              back no.
+            </p>
+            <p style={{ marginTop: "1.2rem" }}>
               Most people who grew up in households where directly asking for things was dangerous have spent
               decades issuing demands disguised as requests, or hints disguised as requests, or — most painfully
               — needs swallowed before they ever reached the level of a request.{" "}
@@ -842,8 +858,7 @@ export default function Home() {
               chest when she texts to reschedule is data you've been ignoring on purpose.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              What you actually feel: dropped. A little invisible. What you actually need: to know you are a real
-              priority, not just an intention.
+              _Dropped. A little invisible._ Both of those are still stories about her — where she put you on a list. Underneath: sad, and a little scared. What you need is to matter to someone reliably enough that you can plan a life around it.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               You've never said this out loud. The version of you who learned early that wanting things has a
@@ -851,9 +866,10 @@ export default function Home() {
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               Here is the practice, applied: find the thing in the body first. Not the argument. Not the evidence
-              of how many times this has happened. The feeling — something between sad and scared — and the need
-              underneath it, which is mattering, contact, something like <em>I want to be someone's plan-A at
-              least occasionally.</em>
+              of how many times this has happened. The feeling, then the need
+              underneath it — mattering, contact, reliability. <em>Being someone's plan-A at least
+              occasionally</em> is one strategy for getting that. It isn't the need. Naming the difference is
+              what keeps the conversation from turning into a negotiation over one specific concession.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               Then the request. <em>You always cancel on me</em> is a prosecution, not a request.{" "}
@@ -971,10 +987,12 @@ export default function Home() {
               Sometimes that information sounds like: <em>I am leaving now. This conversation is over.</em>
             </p>
             <p style={{ marginTop: "1.2rem" }}>
-              NVC isn't asking you to stay. <em>I need to leave this conversation</em> is a fully valid request.{" "}
-              <em>I need some space before we talk about this</em> is a fully valid request.{" "}
-              <em>I am not willing to be in this relationship on these terms</em> is a statement of need as
-              legitimate as any other in the practice.
+              NVC isn't asking you to stay. <em>I'm leaving this conversation</em> isn't a request and doesn't
+              need to be — it's a decision, and you can say it in the same clean grammar.{" "}
+              <em>I need some space before we talk about this</em> can be either, depending on whether you're
+              asking or telling; know which one you mean before you open your mouth.{" "}
+              <em>I am not willing to be in this relationship on these terms</em> is a limit, and it is as
+              legitimate as anything else in the practice.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               There's a difference between <em>NVC doesn't apply here because you're being harmed</em> and{" "}
@@ -1649,8 +1667,7 @@ export default function Home() {
               For the readers who recognized themselves in the codependent version of the trap — the over-listener,
               the swallower of needs in the room, the seminar-trained adult who has been given a beautiful new
               vocabulary in which to keep not-wanting things — the work is probably less in the listening and more
-              in the asking. Give yourself permission to make demands the practice would technically prefer you
-              frame as requests. Sometimes the request can wait. The asking cannot.
+              in the asking. You do not need permission. You need to stop dressing your limits and your decisions up as requests, and then waiting to be granted them. A boundary isn't a favour you're asking for. Sometimes the request can wait. The asking cannot.
             </p>
             <p style={{ marginTop: "1.2rem" }}>
               The point is connection. Not compliance. Not the right sentences. Not getting your partner to come

@@ -41,6 +41,10 @@ _The need is universal._ Not the version contingent on this specific person doin
 
 #callout[A request is something the other person can say no to. If no isn't actually available to them, it was a demand the whole time.]
 
+Which means there are four shapes this can take, and most of the damage comes from mistaking one for another. A *request* invites an answer you don't control: _would you be willing to pick a date next month._ A *boundary* states your own limit and what you'll do about it: _if the yelling keeps up, I'm leaving the room._ A *statement of intent* announces a decision you aren't putting up for a vote: _I'm done for tonight._ A *demand* punishes the no, however politely it's phrased. The line between that and a boundary isn't whether the no costs them anything — it's whether you're protecting yourself or making them pay.
+
+Only the first one needs their yes. The other three are yours. Most of the trouble in this section comes from people disguising the middle two as the first — asking permission for a limit, floating a decision as a question — and then feeling betrayed when the answer comes back no.
+
 Most people who grew up in households where directly asking for things was dangerous have spent decades issuing demands disguised as requests, or hints disguised as requests, or — most painfully — needs swallowed before they ever reached the level of a request. People-pleasing, codependence, the carefully managed niceness of someone who learned early that wanting things gets you hit, ignored, mocked, or left. _I don't really care, whatever you want_ means something very different when it comes from the partner who has shaped their entire life around accommodating yours.
 
 NVC, read through codependence recovery, is not asking you to become more authentic in some abstract spiritual sense. It is asking the body whose first lesson was _do not want anything out loud_ to want something out loud, in front of someone who could refuse you. That is what the practice costs the people who need it most.
@@ -49,11 +53,11 @@ NVC, read through codependence recovery, is not asking you to become more authen
 
 Your friend has been canceling on you for three months. Every time, a good reason. Every time, you say _no worries_ and have mostly convinced yourself it's true. The slight hollow in your chest when she texts to reschedule is data you've been ignoring on purpose.
 
-What you actually feel: dropped. A little invisible. What you actually need: to know you are a real priority, not just an intention.
+_Dropped. A little invisible._ Both of those are still stories about her — where she put you on a list. Underneath: sad, and a little scared. What you need is to matter to someone reliably enough that you can plan a life around it.
 
 You've never said this out loud. The version of you who learned early that wanting things has a cost has been editing the ask before it reaches your mouth for years.
 
-Here is the practice, applied: find the thing in the body first. Not the argument. Not the evidence of how many times this has happened. The feeling — something between sad and scared — and the need underneath it, which is mattering, contact, something like _I want to be someone's plan-A at least occasionally._
+Here is the practice, applied: find the thing in the body first. Not the argument. Not the evidence of how many times this has happened. The feeling, then the need underneath it — mattering, contact, reliability. _Being someone's plan-A at least occasionally_ is one strategy for getting that. It isn't the need. Naming the difference is what keeps the conversation from turning into a negotiation over one specific concession.
 
 Then the request. _You always cancel on me_ is a prosecution, not a request. _Are you sure you can make it next time?_ is pre-emptive surrender dressed as a question. A real request is concrete enough that she can genuinely answer it: _Would you be willing to put something in the calendar for next month and actually hold it — not maybe, not let me check, but hold it?_
 
@@ -93,7 +97,7 @@ What Rosenberg actually wrote is that violence is the tragic expression of an un
 
 Sometimes that information sounds like: _I am leaving now. This conversation is over._
 
-NVC isn't asking you to stay. _I need to leave this conversation_ is a fully valid request. _I need some space before we talk about this_ is a fully valid request. _I am not willing to be in this relationship on these terms_ is a statement of need as legitimate as any other in the practice.
+NVC isn't asking you to stay. _I'm leaving this conversation_ isn't a request and doesn't need to be — it's a decision, and you can say it in the same clean grammar. _I need some space before we talk about this_ can be either, depending on whether you're asking or telling; know which one you mean before you open your mouth. _I am not willing to be in this relationship on these terms_ is a limit, and it is as legitimate as anything else in the practice.
 
 There's a difference between _NVC doesn't apply here because you're being harmed_ and _NVC applies here, and what it is telling you is to leave._ The second sentence is sometimes the answer. You used the practice, and the practice told you to go.
 
